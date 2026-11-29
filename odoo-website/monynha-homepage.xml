@@ -582,6 +582,46 @@
 #monynha-home .m-case-detail[open] .m-case-detail-body{animation:myn-pill-enter .22s ease-out both}
 #monynha-home .m-case-links a{min-height:44px;display:inline-flex;align-items:center}
 @media(prefers-reduced-motion:reduce){#monynha-home .m-case-detail[open] .m-case-detail-body{animation:none!important}}
+
+/* myn-design-v27 — accessible visual hierarchy, media and footer */
+#monynha-home{--m-text:#171220;--m-muted-light:#554763;--m-muted-dark:#d7cde4;--m-link-light:#4f2b88;--m-link-dark:#d6baff;--m-surface-light:#fafafc;--m-surface-dark:#171220;--m-section-space:clamp(48px,6.5vw,88px);--m-readable:68ch;line-height:1.6}
+#monynha-home .m-section{padding-block:var(--m-section-space)}
+#monynha-home .m-section h2{line-height:1.12;letter-spacing:-.045em;text-wrap:balance;animation:none}
+#monynha-home .m-section h3{line-height:1.18;letter-spacing:-.035em}
+#monynha-home .m-intro{max-width:var(--m-readable);opacity:1;line-height:1.65}
+#monynha-home .m-paper .m-intro,#monynha-home .m-step p,#monynha-home .m-brief-choice-body{color:var(--m-text)}
+#monynha-home .m-paper .m-kicker,#monynha-home .m-step span:not(.m-step-sticker),#monynha-home .m-case-type{color:#59358f}
+#monynha-home .m-labs .m-intro,#monynha-home .m-project-body p,#monynha-home .m-studio-block p:not(.m-studio-label){color:var(--m-muted-dark)}
+#monynha-home .m-hero .m-kicker,#monynha-home .m-labs .m-kicker{color:var(--m-link-dark)}
+#monynha-home .m-brief-choice-copy small,#monynha-home .m-brief-privacy,#monynha-home .m-case-footnote{color:var(--m-muted-light);font-size:13px;line-height:1.6}
+#monynha-home .m-tag,#monynha-home .m-case-type,#monynha-home .m-stack-grid div span:not(.m-tech-sticker){font-size:12px;line-height:1.45}
+#monynha-home .m-card p,#monynha-home .m-case dd,#monynha-home .m-project-body p,#monynha-home .m-step p{font-size:16px;line-height:1.65}
+#monynha-home .m-nav .m-language a,#monynha-home .m-mobile-lang a{color:var(--m-text);font-size:12px}
+#monynha-home .m-mobile-lang a[aria-current="true"]{background:#d6baff;color:var(--m-text)}
+#monynha-home .m-button:not(.m-button-dark){color:#0b0b10}
+#monynha-home .m-button-dark{color:#fafafc}
+#monynha-home .m-card-link,#monynha-home .m-case-links a,#monynha-home .m-brief-other a{color:var(--m-link-light);text-decoration:underline;text-underline-offset:4px}
+#monynha-home .m-project-gallery figcaption{font-size:13px;color:var(--m-muted-dark)}
+#monynha-home .m-project-gallery figure img{max-height:320px;width:100%;height:auto;object-fit:contain;background:#171220}
+#monynha-home .m-founder-photo img{object-position:center}
+#monynha-home #processo{background:#f0e9fa;border-top:1px solid #d2c3e8}
+#monynha-home #perguntas{border-bottom:2px solid #171220}
+#monynha-home .m-section .m-section-head{margin-bottom:clamp(24px,3.5vw,40px)}
+#monynha-home .m-card,#monynha-home .m-case{padding:clamp(20px,2.5vw,28px);border:2px solid #0b0b10;border-radius:var(--m-radius-lg)}
+#monynha-home .m-footer{padding-block:clamp(36px,5vw,64px);border-top:2px solid #9767e4}
+#monynha-home .m-footer-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px 40px;align-items:start}
+#monynha-home .m-footer-row &gt; div:first-child{grid-column:1;grid-row:1}
+#monynha-home .m-footer-nav{grid-column:2;grid-row:1;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 16px;align-content:start}
+#monynha-home .m-footer-nav a{display:flex;align-items:center;min-height:44px;font-size:14px;line-height:1.4;overflow-wrap:anywhere;color:var(--m-link-dark)}
+#monynha-home .m-footer-nav a:hover{color:#fafafc}
+#monynha-home .m-footer .m-host-credit,#monynha-home .m-footer .m-font-credit{border-top:1px solid #544162;padding-top:16px;font-size:12px;line-height:1.6;color:#d7cde4;opacity:1}
+#monynha-home .m-footer p{font-size:14px;color:#d7cde4}
+#monynha-home .m-footer .m-brand{color:#fafafc}
+#monynha-home .m-footer .m-brand small{color:#d6baff}
+#monynha-home .m-footer-note{margin-top:8px;max-width:48ch}
+@media(max-width:640px){#monynha-home .m-footer-row{grid-template-columns:minmax(0,1fr);gap:20px}#monynha-home .m-footer-row &gt; div:first-child,#monynha-home .m-footer-nav{grid-column:1;grid-row:auto}#monynha-home .m-footer-nav{grid-row:2;border-top:1px solid #544162;padding-top:12px}#monynha-home .m-footer .m-font-credit{padding-top:0;border-top:0}#monynha-home .m-section{padding-block:48px}#monynha-home .m-card,#monynha-home .m-case{padding:20px}}
+@media(max-width:340px){#monynha-home .m-footer-nav{grid-template-columns:minmax(0,1fr)}}
+
 </style>
 <a class="m-skip" href="#inicio"><t t-if="myn_en">Skip to content</t><t t-else="">Saltar para o conteúdo</t></a><nav class="m-container m-nav" t-att-aria-label="&quot;Main navigation&quot; if myn_en else &quot;Navegação principal&quot;"><a class="m-brand" href="#inicio"><span class="m-mark" aria-hidden="true">M.</span><span>monynha.<small>softwares</small></span></a><div class="m-links"><div class="m-language" aria-label="Idioma / Language"><a href="/pt_PT" t-att-aria-current="'true' if not myn_en else None" lang="pt">PT</a><a href="/en" t-att-aria-current="'true' if myn_en else None" lang="en">EN</a></div><a href="#solucoes"><t t-if="myn_en">Solutions</t><t t-else="">Soluções</t></a><a href="#labs">Labs</a><a href="#casos"><t t-if="myn_en">Case studies</t><t t-else="">Casos</t></a><a href="#processo"><t t-if="myn_en">Our method</t><t t-else="">Método</t></a><a href="#sobre"><t t-if="myn_en">About</t><t t-else="">Sobre</t></a><a href="#perguntas">FAQ</a></div><a class="m-button" href="#contacto"><t t-if="myn_en">Start a project ↗</t><t t-else="">Começar projeto ↗</t></a><details class="m-mobile-nav"><summary><t t-if="myn_en">Explore Monynha</t><t t-else="">Explorar a Monynha</t></summary><div class="m-mobile-links"><a href="#solucoes"><t t-if="myn_en">Solutions</t><t t-else="">Soluções</t></a><a href="#labs">Labs</a><a href="#casos"><t t-if="myn_en">Case studies</t><t t-else="">Casos</t></a><a href="#processo"><t t-if="myn_en">Our method</t><t t-else="">Método</t></a><a href="#sobre"><t t-if="myn_en">About</t><t t-else="">Sobre</t></a><a href="#perguntas">FAQ</a><a href="#contacto"><t t-if="myn_en">Contact</t><t t-else="">Contacto</t></a></div><div class="m-mobile-lang" aria-label="Idioma / Language"><a href="/pt_PT" t-att-aria-current="'true' if not myn_en else None" lang="pt">PT</a><a href="/en" t-att-aria-current="'true' if myn_en else None" lang="en">EN</a></div></details></nav>
 <section id="inicio" tabindex="-1" class="m-hero" data-name="Monynha · Hero"><div class="m-container m-hero-grid"><div class="m-reveal"><p class="m-kicker"><t t-if="myn_en">Software studio · Portugal</t><t t-else="">Estúdio de software · Portugal</t></p><h1 aria-label="Monynha Softwares"><span class="m-heading-line"><span class="m-heading-ink">MONYNHA</span></span> <span class="m-heading-line"><span class="m-heading-ink">SOFTWARES.</span></span></h1><p class="m-lead"><t t-if="myn_en">We design and build software for people and businesses.</t><t t-else="">Desenhamos e desenvolvemos software para pessoas e empresas.</t></p><div class="m-actions"><a class="m-button" href="#contacto"><t t-if="myn_en">Start a project ↗</t><t t-else="">Começar projeto ↗</t></a><a class="m-button m-button-light" href="#labs"><t t-if="myn_en">Explore our labs</t><t t-else="">Explorar os nossos labs</t></a></div><p class="m-hero-caption"><t t-if="myn_en">Independent software studio in Portugal.</t><t t-else="">Estúdio independente de software em Portugal.</t></p></div><div class="m-cute-stage"><div class="m-cute-label"><span>MONYNHA / O2</span><span>✿</span></div><div class="m-cute-scene" aria-hidden="true"><div class="m-cute-sticker m-sticker-code">{ }</div><div class="m-cute-sticker m-sticker-heart">♥</div><div class="m-cute-sticker m-sticker-flower">✿</div><div class="m-cute-logo"><svg xmlns="http://www.w3.org/2000/svg" width="156" height="156" aria-hidden="true" focusable="false" viewBox="0 0 1200 1200" fill="none">
