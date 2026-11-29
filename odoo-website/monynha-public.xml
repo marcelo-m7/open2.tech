@@ -164,43 +164,6 @@
 @media(max-width:540px){#monynha-home .m-nav .m-button{white-space:normal;font-size:11px;padding:10px 12px}#monynha-home .m-brand{font-size:16px}#monynha-home .m-mark{width:37px;height:37px;font-size:22px}#monynha-home .m-nav .m-links{gap:8px 15px}#monynha-home .m-nav .m-links a{padding-block:10px}#monynha-home .m-hero h1{font-size:clamp(32px,9.4vw,56px)}#monynha-home .m-orbit{height:205px}#monynha-home .m-project-art{height:160px}#monynha-home .m-project-body{padding:20px}#monynha-home .m-quickproof{gap:6px}#monynha-home .m-quickproof span{font-size:10px;padding:6px 9px}}
 @media(prefers-reduced-motion:reduce){#monynha-home .m-board,#monynha-home .m-core,#monynha-home .m-spark,#monynha-home .m-beam{animation:none!important}#monynha-home .m-beam{display:none}#monynha-home .m-project:hover .m-art-window,#monynha-home .m-card:hover,#monynha-home .m-project:hover,#monynha-home .m-button:hover{transform:none}}
 
-/* myn-frontend-v4 — local diagnostic, no external script or persistence */
-#monynha-home .m-diagnostic{background:#21172f;color:#fafafc}
-#monynha-home .m-diagnostic-shell{display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:start;margin-top:32px}
-#monynha-home .m-diagnostic-panel{padding:clamp(18px,3vw,32px);border:1px solid #685181;border-radius:20px;background:#171220}
-#monynha-home .m-diagnostic-panel fieldset{padding:0;margin:0 0 24px;border:0;min-width:0}
-#monynha-home .m-diagnostic-panel legend{float:none;width:auto;padding:0;margin-bottom:12px;font-size:17px;font-weight:800;color:#fafafc}
-#monynha-home .m-diagnostic-panel legend span{color:#d6baff;font:800 12px ui-monospace,monospace;margin-right:8px}
-#monynha-home .m-diagnostic-option{display:flex;align-items:flex-start;gap:12px;padding:14px;margin:8px 0;border:1px solid #5e4d72;border-radius:12px;background:#251b35;cursor:pointer;transition:background .2s,border-color .2s}
-#monynha-home .m-diagnostic-option input{appearance:auto;accent-color:#9767e4;width:20px;height:20px;margin:2px 0 0;flex:none}
-#monynha-home .m-diagnostic-option strong{display:block;font-size:15px;color:#fafafc}
-#monynha-home .m-diagnostic-option small{display:block;font-size:13px;color:#d7cde4;margin-top:5px;line-height:1.4}
-#monynha-home .m-diagnostic-option:focus-within{outline:2px solid #d6baff;outline-offset:2px}
-#monynha-home .m-diagnostic-option:has(input:checked){border-color:#d6baff;background:#39234f;box-shadow:inset 0 0 0 1px #d6baff}
-#monynha-home .m-diagnostic-output{border:2px solid #0b0b10;border-radius:20px;background:#fafafc;color:#0b0b10;box-shadow:7px 7px 0 #9767e4;padding:clamp(20px,3vw,32px)}
-#monynha-home .m-diagnostic-output h3{font-size:clamp(27px,3vw,38px);margin:12px 0}
-#monynha-home .m-diagnostic-output p{font-size:15px;line-height:1.6}
-#monynha-home .m-diagnostic-output ol{margin:20px 0;padding-left:22px;line-height:1.6}
-#monynha-home .m-diagnostic-output li{margin-bottom:9px}
-#monynha-home .m-diagnostic-eyebrow{font-size:11px!important;letter-spacing:.12em;font-weight:800;color:#6940ab;text-transform:uppercase}
-#monynha-home .m-diagnostic-output .m-diagnostic-note{font-size:12px;line-height:1.5;color:#554763;margin-top:16px}
-#monynha-home .m-diagnostic-result{display:none}
-#monynha-home .m-diagnostic-empty{display:block}
-#monynha-home .m-diagnostic-fallback{margin-top:22px;font-size:13px;color:#d6baff;line-height:1.5}
-#monynha-home .m-diagnostic-fallback a{text-decoration:underline}
-#monynha-home .m-diagnostic-shell:has(input[name="myn-goal"]:checked):has(input[name="myn-stage"]:checked) .m-diagnostic-empty{display:none}
-#monynha-home .m-diagnostic-shell:has(input[name="myn-goal"][value="build"]:checked):has(input[name="myn-stage"][value="idea"]:checked) .m-result-build-idea{display:block}
-#monynha-home .m-diagnostic-shell:has(input[name="myn-goal"][value="build"]:checked):has(input[name="myn-stage"][value="running"]:checked) .m-result-build-running{display:block}
-#monynha-home .m-diagnostic-shell:has(input[name="myn-goal"][value="build"]:checked):has(input[name="myn-stage"][value="scale"]:checked) .m-result-build-scale{display:block}
-#monynha-home .m-diagnostic-shell:has(input[name="myn-goal"][value="connect"]:checked):has(input[name="myn-stage"][value="idea"]:checked) .m-result-connect-idea{display:block}
-#monynha-home .m-diagnostic-shell:has(input[name="myn-goal"][value="connect"]:checked):has(input[name="myn-stage"][value="running"]:checked) .m-result-connect-running{display:block}
-#monynha-home .m-diagnostic-shell:has(input[name="myn-goal"][value="connect"]:checked):has(input[name="myn-stage"][value="scale"]:checked) .m-result-connect-scale{display:block}
-#monynha-home .m-diagnostic-shell:has(input[name="myn-goal"][value="think"]:checked):has(input[name="myn-stage"][value="idea"]:checked) .m-result-think-idea{display:block}
-#monynha-home .m-diagnostic-shell:has(input[name="myn-goal"][value="think"]:checked):has(input[name="myn-stage"][value="running"]:checked) .m-result-think-running{display:block}
-#monynha-home .m-diagnostic-shell:has(input[name="myn-goal"][value="think"]:checked):has(input[name="myn-stage"][value="scale"]:checked) .m-result-think-scale{display:block}
-@media(max-width:800px){#monynha-home .m-diagnostic-shell{grid-template-columns:1fr}}
-@media(prefers-reduced-motion:reduce){#monynha-home .m-diagnostic-option{transition:none}}
-
 /* myn-frontend-v5 — native PT/EN locale switch */
 #monynha-home .m-language{display:inline-flex;align-items:center;border:1px solid #685181;border-radius:8px;padding:2px;gap:2px;flex:none}
 #monynha-home .m-language a{font-size:10px;line-height:1;padding:9px 10px;border-radius:5px;color:#d7cde4}
@@ -333,11 +296,183 @@
 @supports(animation-timeline:view()){ @media(prefers-reduced-motion:no-preference){#monynha-home .m-section:not(.m-hero) h2{animation:myn-section-enter linear both;animation-timeline:view();animation-range:entry 0% entry 85%}}}
 @media(max-width:540px){#monynha-home .m-strip .m-container{gap:8px 14px}#monynha-home .m-strip .m-strip-word{font-size:10px;gap:5px}#monynha-home .m-strip .m-strip-sep{display:none}}
 @media(prefers-reduced-motion:reduce){#monynha-home .m-heading-ink,#monynha-home .m-hero .m-lead,#monynha-home .m-hero .m-actions,#monynha-home .m-hero .m-hero-caption,#monynha-home .m-editorial-mark,#monynha-home .m-section h2{animation:none!important;opacity:1!important;transform:none!important;clip-path:none!important}#monynha-home .m-editorial-mark .m-ed-letter,#monynha-home .m-project-word{transition:none!important;transform:none!important}}
+
+/* myn-playful-v10 — original Monynha palette, rounded type and handmade stickers */
+#monynha-home{--m-bg:#171220;--m-paper:#fafafc;--m-violet:#9767e4;--m-mint:#a8f5cb;--m-pink:#ffb3d9;background:#fafafc;color:#0b0b10;font-family:Inter,"Trebuchet MS",system-ui,sans-serif}
+#monynha-home h1,#monynha-home h2,#monynha-home h3{font-family:"Space Grotesk","Trebuchet MS",ui-rounded,Inter,system-ui,sans-serif;font-weight:800;letter-spacing:-.045em;line-height:1.12}
+#monynha-home .m-nav{max-width:1220px;background:#fafafc;border-bottom:0;padding-block:20px;gap:16px}
+#monynha-home .m-brand{font-family:"Space Grotesk","Trebuchet MS",system-ui,sans-serif;font-size:20px;letter-spacing:-.055em}
+#monynha-home .m-mark{border-radius:13px;background:#9767e4;box-shadow:3px 3px 0 #0b0b10}
+#monynha-home .m-nav .m-links{font-size:12px;letter-spacing:0;text-transform:none}
+#monynha-home .m-language{border-radius:99px;padding:3px}
+#monynha-home .m-language a[aria-current="true"]{border-radius:99px;background:#d6baff;color:#0b0b10}
+#monynha-home .m-button{border-radius:14px;box-shadow:4px 4px 0 #0b0b10;transition:transform .22s,box-shadow .22s}
+#monynha-home .m-button:active{transform:translate(3px,3px);box-shadow:1px 1px 0 #0b0b10}
+#monynha-home .m-hero{background:#171220;color:#fafafc;border:0;border-radius:28px;margin:0 clamp(8px,2vw,24px);padding-block:clamp(48px,6.5vw,90px)}
+#monynha-home .m-hero-grid{grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(28px,4vw,56px)}
+#monynha-home .m-hero h1{font-size:clamp(40px,6.4vw,92px);font-weight:850;letter-spacing:-.065em;line-height:1}
+#monynha-home .m-hero h1 .m-heading-line{color:#fafafc}
+#monynha-home .m-hero h1 .m-heading-line:last-child{color:#d6baff;font-style:italic}
+#monynha-home .m-hero .m-kicker{display:inline-flex;max-width:100%;border:1px solid #d6baff;border-radius:99px;background:#2b2040;padding:8px 13px;color:#d6baff;font-size:10px;letter-spacing:.09em}
+#monynha-home .m-hero .m-lead{font-size:clamp(17px,1.9vw,23px);color:#e1d9e9;line-height:1.6}
+#monynha-home .m-hero .m-hero-caption{color:#c6bbd4}
+#monynha-home .m-hero .m-button-light{background:#fafafc;color:#0b0b10}
+#monynha-home .m-cute-stage{min-width:0;position:relative;border:3px solid #0b0b10;box-shadow:8px 8px 0 #0b0b10;background:#d6baff;border-radius:26px;color:#0b0b10;padding:20px;animation:myn-cute-enter .75s .12s cubic-bezier(.22,1,.36,1) both}
+#monynha-home .m-cute-label,#monynha-home .m-cute-bottom{display:flex;align-items:center;justify-content:space-between;gap:12px;font-size:13px;font-weight:800}
+#monynha-home .m-cute-label{font-size:11px;letter-spacing:.08em;border-bottom:2px dashed #0b0b10;padding-bottom:12px}
+#monynha-home .m-cute-label span:last-child{font-size:23px;line-height:1}
+#monynha-home .m-cute-scene{height:250px;position:relative;display:grid;place-items:center;isolation:isolate}
+#monynha-home .m-cute-logo{width:156px;height:156px;max-width:60%;background:#171220;border:3px solid #0b0b10;border-radius:25px;box-shadow:6px 6px 0 #0b0b10;overflow:hidden;transform:rotate(-7deg);animation:myn-cute-bob 2.8s ease-in-out 2}
+#monynha-home .m-cute-logo svg{display:block;width:100%;height:100%}
+#monynha-home .m-cute-sticker{position:absolute;display:grid;place-items:center;font-size:25px;font-weight:900;line-height:1;border:2px solid #0b0b10;box-shadow:3px 3px 0 #0b0b10;width:54px;height:54px;border-radius:15px;z-index:2;transition:transform .3s}
+#monynha-home .m-sticker-code{left:4%;top:12%;background:#a8f5cb;transform:rotate(-13deg);font:800 20px ui-monospace,monospace}
+#monynha-home .m-sticker-heart{right:4%;top:18%;background:#ffb3d9;transform:rotate(12deg)}
+#monynha-home .m-sticker-flower{left:12%;bottom:7%;background:#fff0a8;transform:rotate(10deg)}
+#monynha-home .m-cute-fairy{position:absolute;right:0;bottom:4%;z-index:3;transform:rotate(8deg);animation:myn-fairy-hop 2.8s .35s ease-in-out 2}
+#monynha-home .m-fairy-wings{transform-origin:50% 48%;animation:myn-wing-wiggle .65s .4s ease-in-out 5}
+#monynha-home .m-cute-dot{position:absolute;font-size:19px;color:#59358f;animation:myn-cute-twinkle 1.4s .2s ease-in-out 3}
+#monynha-home .m-dot-one{left:25%;top:6%}
+#monynha-home .m-dot-two{right:29%;bottom:5%}
+#monynha-home .m-cute-bottom{border-top:2px dashed #0b0b10;padding-top:14px}
+#monynha-home .m-cute-mini{background:#fafafc;border:2px solid #0b0b10;border-radius:99px;padding:5px 11px;transform:rotate(6deg)}
+#monynha-home .m-strip{margin:18px clamp(12px,4vw,44px) 0;background:#fafafc;color:#0b0b10;border:0}
+#monynha-home .m-strip .m-container{justify-content:center}
+#monynha-home .m-strip .m-strip-word{border:2px solid #0b0b10;border-radius:99px;background:#fff;padding:9px 15px;box-shadow:2px 2px 0 #0b0b10;letter-spacing:0;text-transform:none;font-size:12px}
+#monynha-home .m-strip .m-strip-no{color:#6940ab}
+#monynha-home .m-strip .m-strip-sep{display:none}
+#monynha-home .m-section{padding-block:clamp(55px,7vw,90px)}
+#monynha-home .m-section h2{font-size:clamp(34px,4.8vw,65px);letter-spacing:-.05em}
+#monynha-home .m-section .m-kicker{display:inline-flex;border-radius:99px;border:1px solid currentColor;padding:7px 12px;font-size:10px;letter-spacing:.08em}
+#monynha-home .m-grid,#monynha-home .m-case-grid{border:0;gap:20px}
+#monynha-home .m-card,#monynha-home .m-case{border:2px solid #0b0b10;border-radius:22px;box-shadow:4px 4px 0 #0b0b10;padding:24px;background:white;transition:transform .22s,box-shadow .22s,background .22s}
+#monynha-home .m-card:last-child,#monynha-home .m-case:last-child{border:2px solid #0b0b10}
+#monynha-home .m-card .m-icon{display:grid;border-radius:17px;transform:rotate(-6deg)}
+#monynha-home .m-card:nth-child(2) .m-icon{transform:rotate(5deg)}
+#monynha-home .m-card:nth-child(3) .m-icon{background:#ffb3d9;transform:rotate(-4deg)}
+#monynha-home .m-card .m-number{color:#6940ab}
+#monynha-home .m-tag{border:1px solid currentColor;border-radius:99px;padding:5px 10px;font-size:10px;line-height:1.2}
+#monynha-home .m-tag+.m-tag:before{content:none}
+#monynha-home .m-service-line{background:#f0e9fa;border:1px solid #d8c9ed;border-radius:17px;padding:20px}
+#monynha-home .m-labs{background:#171220}
+#monynha-home .m-projects{background:transparent;border:0;gap:20px}
+#monynha-home .m-project{border:2px solid #685181;border-radius:23px;background:#21182f;box-shadow:4px 4px 0 #0b0b10;transition:transform .25s,box-shadow .25s}
+#monynha-home .m-project-art{height:155px;padding:24px;border-radius:19px 19px 0 0;align-items:center;position:relative}
+#monynha-home .m-project-word{font-family:"Space Grotesk","Trebuchet MS",system-ui,sans-serif;letter-spacing:-.065em}
+#monynha-home .m-art-facodi{--art-bg:#a7e8be;--art-fg:#142846}
+#monynha-home .m-art-open2{--art-bg:#d6baff;--art-fg:#171220}
+#monynha-home .m-art-boteco{--art-bg:#fff0a8;--art-fg:#382422}
+#monynha-home .m-art-lead{--art-bg:#ffb3d9;--art-fg:#302047}
+#monynha-home .m-case-index{display:grid;place-items:center;width:38px;height:38px;border:2px solid #0b0b10;border-radius:12px;background:#d6baff;color:#0b0b10}
+#monynha-home .m-step{border:2px solid #0b0b10;border-radius:18px;padding:24px;background:#f5efff}
+#monynha-home .m-step:nth-child(2){background:#e8f9ed}
+#monynha-home .m-step:nth-child(3){background:#fff2d5}
+#monynha-home .m-studio-profile,#monynha-home .m-stack{border:1px solid #685181;background:#21182f;border-radius:20px;padding:24px}
+#monynha-home .m-stack-grid div{border:1px solid #4b3c60;border-radius:12px;background:#171220;padding:12px}
+#monynha-home .m-faq{border:0;gap:14px}
+#monynha-home .m-faq details{border:2px solid #0b0b10;border-radius:17px;background:#fff;padding:18px;box-shadow:3px 3px 0 #0b0b10}
+#monynha-home .m-brief{border-radius:22px;box-shadow:5px 5px 0 #0b0b10}
+#monynha-home .m-contact{border-radius:28px 28px 0 0}
+#monynha-home .m-footer .m-brand small{color:#d6baff}
+@keyframes myn-cute-enter{from{opacity:0;transform:translateY(18px) rotate(3deg)}to{opacity:1;transform:translateY(0) rotate(0)}}
+@keyframes myn-cute-bob{0%,100%{transform:translateY(0) rotate(-7deg)}50%{transform:translateY(-8px) rotate(-3deg)}}
+@keyframes myn-fairy-hop{0%,100%{transform:translateY(0) rotate(8deg)}45%{transform:translate(-11px,-20px) rotate(-8deg)}70%{transform:translate(2px,-8px) rotate(3deg)}}
+@keyframes myn-wing-wiggle{0%,100%{transform:scaleX(1)}50%{transform:scaleX(.72)}}
+@keyframes myn-cute-twinkle{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.45;transform:scale(.8)}}
+@media(hover:hover) and (pointer:fine){#monynha-home .m-cute-stage:hover .m-sticker-code{transform:rotate(-5deg) translateY(-3px)}#monynha-home .m-cute-stage:hover .m-sticker-heart{transform:rotate(4deg) scale(1.08)}#monynha-home .m-card:hover,#monynha-home .m-case:hover{transform:translateY(-4px);box-shadow:4px 8px 0 #0b0b10;background:#f5efff}#monynha-home .m-project:hover{transform:translateY(-4px);box-shadow:4px 8px 0 #0b0b10}}
+@media(max-width:960px){#monynha-home .m-case-grid{grid-template-columns:1fr}}
+@media(max-width:860px){#monynha-home .m-hero-grid{grid-template-columns:1fr}#monynha-home .m-hero h1{font-size:clamp(40px,9.7vw,75px)}#monynha-home .m-cute-stage{width:100%;max-width:500px;margin-inline:auto}#monynha-home .m-card,#monynha-home .m-case{border:2px solid #0b0b10}#monynha-home .m-nav .m-links{border-top:1px solid #ddd4e8}}
+@media(max-width:540px){#monynha-home .m-hero{border-radius:20px;margin-inline:8px}#monynha-home .m-hero h1{font-size:clamp(30px,9.1vw,52px)}#monynha-home .m-cute-stage{padding:15px}#monynha-home .m-cute-scene{height:210px}#monynha-home .m-cute-logo{width:126px;height:126px}#monynha-home .m-cute-sticker{width:42px;height:42px;font-size:20px}#monynha-home .m-cute-fairy svg{width:68px;height:60px}#monynha-home .m-strip .m-strip-word{font-size:10px;padding:7px 11px}#monynha-home .m-card,#monynha-home .m-case{padding:20px}#monynha-home .m-project-art{height:120px}#monynha-home .m-step{padding:20px}}
+@media(prefers-reduced-motion:reduce){#monynha-home .m-cute-stage,#monynha-home .m-cute-logo,#monynha-home .m-cute-fairy,#monynha-home .m-fairy-wings,#monynha-home .m-cute-dot{animation:none!important;opacity:1!important}#monynha-home .m-card:hover,#monynha-home .m-case:hover,#monynha-home .m-project:hover{transform:none!important}#monynha-home .m-cute-sticker{transition:none!important}}
 </style>
 <a class="m-skip" href="#inicio"><t t-if="myn_en">Skip to content</t><t t-else="">Saltar para o conteúdo</t></a><nav class="m-container m-nav" t-att-aria-label="&quot;Main navigation&quot; if myn_en else &quot;Navegação principal&quot;"><a class="m-brand" href="#inicio"><span class="m-mark" aria-hidden="true">M.</span><span>monynha.<small>softwares</small></span></a><div class="m-links"><div class="m-language" aria-label="Idioma / Language"><a href="/website/lang/pt?r=/monynha" t-att-aria-current="'true' if not myn_en else None" lang="pt">PT</a><a href="/website/lang/en?r=/en/monynha" t-att-aria-current="'true' if myn_en else None" lang="en">EN</a></div><a href="#solucoes"><t t-if="myn_en">Solutions</t><t t-else="">Soluções</t></a><a href="#labs">Labs</a><a href="#casos"><t t-if="myn_en">Case studies</t><t t-else="">Casos</t></a><a href="#processo"><t t-if="myn_en">Our method</t><t t-else="">Método</t></a><a href="#sobre"><t t-if="myn_en">About</t><t t-else="">Sobre</t></a><a href="#perguntas">FAQ</a></div><a class="m-button" href="#contacto"><t t-if="myn_en">Start a project ↗</t><t t-else="">Começar projeto ↗</t></a></nav>
-<section id="inicio" tabindex="-1" class="m-hero" data-name="Monynha · Hero"><div class="m-container m-hero-grid"><div class="m-reveal"><p class="m-kicker">Software studio · Portugal · Remote first</p><h1><span class="m-heading-line"><span class="m-heading-ink">MONYNHA</span></span><span class="m-heading-line"><span class="m-heading-ink">SOFTWARES.</span></span></h1><p class="m-lead"><t t-if="myn_en">We design and build software for people and businesses.</t><t t-else="">Desenhamos e desenvolvemos software para pessoas e empresas.</t></p><div class="m-actions"><a class="m-button" href="#contacto"><t t-if="myn_en">Start a project ↗</t><t t-else="">Começar projeto ↗</t></a><a class="m-button m-button-light" href="#labs"><t t-if="myn_en">Explore our labs</t><t t-else="">Explorar os nossos labs</t></a></div><p class="m-hero-caption"><t t-if="myn_en">Independent studio based in Portugal.</t><t t-else="">Estúdio independente em Portugal.</t></p></div><div class="m-editorial-mark" aria-hidden="true"><div class="m-ed-top"><span>MONYNHA / O2</span><span>PT · 01</span></div><div class="m-ed-letter">M.</div><div class="m-ed-bottom"><t t-if="myn_en">Software engineering.<br/>Built by people.</t><t t-else="">Engenharia de software.<br/>Feita por pessoas.</t></div></div></div></section>
+<section id="inicio" tabindex="-1" class="m-hero" data-name="Monynha · Hero"><div class="m-container m-hero-grid"><div class="m-reveal"><p class="m-kicker"><t t-if="myn_en">Software studio · Portugal</t><t t-else="">Estúdio de software · Portugal</t></p><h1><span class="m-heading-line"><span class="m-heading-ink">MONYNHA</span></span><span class="m-heading-line"><span class="m-heading-ink">SOFTWARES.</span></span></h1><p class="m-lead"><t t-if="myn_en">We design and build software for people and businesses.</t><t t-else="">Desenhamos e desenvolvemos software para pessoas e empresas.</t></p><div class="m-actions"><a class="m-button" href="#contacto"><t t-if="myn_en">Start a project ↗</t><t t-else="">Começar projeto ↗</t></a><a class="m-button m-button-light" href="#labs"><t t-if="myn_en">Explore our labs</t><t t-else="">Explorar os nossos labs</t></a></div><p class="m-hero-caption"><t t-if="myn_en">Independent software studio in Portugal.</t><t t-else="">Estúdio independente de software em Portugal.</t></p></div><div class="m-cute-stage" aria-hidden="true"><div class="m-cute-label"><span>MONYNHA / O2</span><span>✿</span></div><div class="m-cute-scene"><div class="m-cute-sticker m-sticker-code">&lt;/&gt;</div><div class="m-cute-sticker m-sticker-heart">♥</div><div class="m-cute-sticker m-sticker-flower">✿</div><div class="m-cute-logo"><svg xmlns="http://www.w3.org/2000/svg" width="156" height="156" aria-hidden="true" focusable="false" viewBox="0 0 1200 1200" fill="none">
+  <defs>
+    <linearGradient id="myn-cute-bg" x1="0" y1="0" x2="1200" y2="1200" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#110A22"/>
+      <stop offset="0.55" stop-color="#0F091E"/>
+      <stop offset="1" stop-color="#140B27"/>
+    </linearGradient>
+
+    <linearGradient id="myn-cute-msGrad" x1="260" y1="180" x2="960" y2="960" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#F5F2FF"/>
+      <stop offset="0.23" stop-color="#E7DBFF"/>
+      <stop offset="0.52" stop-color="#B780FF"/>
+      <stop offset="0.78" stop-color="#8D5AF1"/>
+      <stop offset="1" stop-color="#5E2DBF"/>
+    </linearGradient>
+
+    <linearGradient id="myn-cute-shadowGrad" x1="210" y1="250" x2="975" y2="1000" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#2D114D" stop-opacity="0.88"/>
+      <stop offset="1" stop-color="#07030E" stop-opacity="0.96"/>
+    </linearGradient>
+
+    <linearGradient id="myn-cute-strokeGrad" x1="310" y1="220" x2="900" y2="920" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#C997FF"/>
+      <stop offset="1" stop-color="#7B45E4"/>
+    </linearGradient>
+
+    <filter id="myn-cute-softGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="22" result="blur"/>
+      <feColorMatrix in="blur" type="matrix" values="1 0 0 0 0.58                 0 1 0 0 0.35                 0 0 1 0 1.00                 0 0 0 0.45 0"/>
+      <feMerge>
+        <feMergeNode/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <filter id="myn-cute-deepShadow" x="-40%" y="-40%" width="200%" height="200%">
+      <feOffset dx="24" dy="28" result="off1"/>
+      <feGaussianBlur in="off1" stdDeviation="18" result="blur1"/>
+      <feColorMatrix in="blur1" type="matrix" values="1 0 0 0 0                 0 1 0 0 0                 0 0 1 0 0                 0 0 0 0.62 0"/>
+      <feMerge>
+        <feMergeNode/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <filter id="myn-cute-smallGlow" x="-300%" y="-300%" width="700%" height="700%">
+      <feGaussianBlur stdDeviation="10"/>
+    </filter>
+
+    <clipPath id="myn-cute-clipS">
+      <path d="M852 339C852 298 818 264 771 264H584V396H737C765 396 789 417 789 442C789 468 765 489 737 489H612C534 489 470 548 470 620C470 693 534 752 612 752H839V620H646C617 620 593 600 593 574C593 549 617 528 646 528H771C850 528 914 469 914 396C914 364 903 339 852 339Z"/>
+    </clipPath>
+  </defs>
+
+  <rect width="1200" height="1200" rx="260" fill="url(#myn-cute-bg)"/>
+
+  <circle cx="165" cy="220" r="6" fill="#D8FF24" filter="url(#myn-cute-smallGlow)"/>
+  <circle cx="995" cy="290" r="7" fill="#A764FF" filter="url(#myn-cute-smallGlow)"/>
+  <circle cx="1040" cy="980" r="8" fill="#D8FF24" filter="url(#myn-cute-smallGlow)"/>
+  <circle cx="210" cy="910" r="6" fill="#8D5AF1" filter="url(#myn-cute-smallGlow)"/>
+
+  <g filter="url(#myn-cute-softGlow)" opacity="0.18">
+    <path d="M300 824L470 320H596L716 605L837 320H965L1135 824H998L892 487L754 824H675L543 487L437 824H300Z" fill="#A764FF"/>
+  </g>
+
+  <g filter="url(#myn-cute-deepShadow)">
+    <path d="M230 840L410 300H533L648 566L764 300H887L1067 840H935L824 505L694 840H603L473 505L362 840H230Z" fill="url(#myn-cute-shadowGrad)"/>
+    <path d="M852 339C852 298 818 264 771 264H584V396H737C765 396 789 417 789 442C789 468 765 489 737 489H612C534 489 470 548 470 620C470 693 534 752 612 752H839V620H646C617 620 593 600 593 574C593 549 617 528 646 528H771C850 528 914 469 914 396C914 364 903 339 852 339Z" fill="url(#myn-cute-shadowGrad)"/>
+  </g>
+
+  <g filter="url(#myn-cute-softGlow)">
+    <path d="M200 810L380 270H503L618 536L734 270H857L1037 810H905L794 475L664 810H573L443 475L332 810H200Z" fill="url(#myn-cute-msGrad)"/>
+    <path d="M852 339C852 298 818 264 771 264H584V396H737C765 396 789 417 789 442C789 468 765 489 737 489H612C534 489 470 548 470 620C470 693 534 752 612 752H839V620H646C617 620 593 600 593 574C593 549 617 528 646 528H771C850 528 914 469 914 396C914 364 903 339 852 339Z" fill="url(#myn-cute-msGrad)"/>
+  </g>
+
+  <g clip-path="url(#myn-cute-clipS)" opacity="0.88">
+    <path d="M210 755L360 305H465L575 555L685 305H790L940 755H827L736 468L633 755H528L424 468L333 755H210Z" fill="#0C0717"/>
+  </g>
+
+  <path d="M200 810L380 270H503L618 536L734 270H857L1037 810H905L794 475L664 810H573L443 475L332 810H200Z" stroke="url(#myn-cute-strokeGrad)" stroke-width="18" stroke-linejoin="round"/>
+  <path d="M852 339C852 298 818 264 771 264H584V396H737C765 396 789 417 789 442C789 468 765 489 737 489H612C534 489 470 548 470 620C470 693 534 752 612 752H839V620H646C617 620 593 600 593 574C593 549 617 528 646 528H771C850 528 914 469 914 396C914 364 903 339 852 339Z" stroke="url(#myn-cute-strokeGrad)" stroke-width="18" stroke-linejoin="round"/>
+
+  <path d="M304 864H896" stroke="#8D5AF1" stroke-opacity="0.3" stroke-width="16" stroke-linecap="round"/>
+  <text x="600" y="965" text-anchor="middle" fill="#F1EBFF" font-size="92" font-weight="700" letter-spacing="10" font-family="Arial, Helvetica, sans-serif">MONYNHA</text>
+  <text x="600" y="1050" text-anchor="middle" fill="#9E67FF" font-size="68" font-weight="700" letter-spacing="14" font-family="Arial, Helvetica, sans-serif">SOFTWARES</text>
+</svg></div><div class="m-cute-fairy"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 88" width="88" height="78" fill="none" focusable="false"><g class="m-fairy-wings" stroke="#0b0b10" stroke-width="2.5" stroke-linejoin="round"><path d="M47 46C13 48 5 20 14 13C27 2 42 19 48 35Z" fill="#a8f5cb"/><path d="M53 46C87 48 95 20 86 13C73 2 58 19 52 35Z" fill="#ffb3d9"/><path d="M46 45C16 40 10 63 23 67C34 71 43 60 49 52Z" fill="#d6baff"/><path d="M54 45C84 40 90 63 77 67C66 71 57 60 51 52Z" fill="#fff0a8"/></g><circle cx="50" cy="44" r="19" fill="#fafafc" stroke="#0b0b10" stroke-width="3"/><circle cx="44" cy="42" r="2.7" fill="#0b0b10"/><circle cx="56" cy="42" r="2.7" fill="#0b0b10"/><path d="M45 50Q50 55 55 50" stroke="#0b0b10" stroke-width="2" stroke-linecap="round"/><circle cx="39" cy="49" r="3.5" fill="#ffb3d9"/><circle cx="61" cy="49" r="3.5" fill="#ffb3d9"/><path d="M50 16V6M45 11H55" stroke="#0b0b10" stroke-width="2.5" stroke-linecap="round"/></svg></div><span class="m-cute-dot m-dot-one">✦</span><span class="m-cute-dot m-dot-two">✧</span></div><div class="m-cute-bottom"><span><t t-if="myn_en">Software built by people.</t><t t-else="">Software feito por pessoas.</t></span><span class="m-cute-mini">:)</span></div></div></div></section>
 <div class="m-strip"><div class="m-container"><span class="m-strip-word"><span class="m-strip-no">01 /</span><t t-if="myn_en">Build</t><t t-else="">Construir</t></span><span class="m-strip-sep" aria-hidden="true">—</span><span class="m-strip-word"><span class="m-strip-no">02 /</span><t t-if="myn_en">Automate</t><t t-else="">Automatizar</t></span><span class="m-strip-sep" aria-hidden="true">—</span><span class="m-strip-word"><span class="m-strip-no">03 /</span><t t-if="myn_en">Transform</t><t t-else="">Transformar</t></span></div></div>
-<section id="solucoes" class="m-section m-paper" data-name="Monynha · Soluções"><div class="m-container"><div class="m-section-head"><div><p class="m-kicker"><t t-if="myn_en">01 / What we do</t><t t-else="">01 / O que fazemos</t></p><h2><t t-if="myn_en">Less complexity.</t><t t-else="">Menos complexidade.</t><br/><t t-if="myn_en">More possibilities.</t><t t-else="">Mais possibilidades.</t></h2><p class="m-intro"><t t-if="myn_en">From a process that needs room to breathe to an entirely new digital product: we connect strategy, design and engineering.</t><t t-else="">De um processo que precisa de respirar a um produto digital inteiramente novo: ligamos estratégia, design e engenharia.</t></p></div></div><div class="m-grid"><article class="m-card"><span class="m-number">01 / BUILD</span><div class="m-icon" aria-hidden="true">&lt;/&gt;</div><h3><t t-if="myn_en">Custom software</t><t t-else="">Software à medida</t></h3><p><t t-if="myn_en">Web applications, digital platforms, APIs and internal tools designed around real people and operations.</t><t t-else="">Aplicações web, plataformas digitais, APIs e ferramentas internas pensadas para pessoas e operações reais.</t></p><div class="m-tags"><span class="m-tag">Full stack</span><span class="m-tag">UX</span></div><a class="m-card-link" href="#contacto" t-att-aria-label="&quot;Discuss custom software&quot; if myn_en else &quot;Conversar sobre Software à medida&quot;"><t t-if="myn_en">Discuss this service ↗</t><t t-else="">Conversar sobre este serviço ↗</t></a></article><article class="m-card"><span class="m-number">02 / CONNECT</span><div class="m-icon" aria-hidden="true">↔</div><h3><t t-if="myn_en">Odoo &amp; integrations</t><t t-else="">Odoo &amp; integrações</t></h3><p><t t-if="myn_en">ERP, CRM, process automation and systems integration to turn fragmented operations into clear workflows.</t><t t-else="">ERP, CRM, automação de processos e integração de sistemas para transformar operações dispersas em fluxos claros.</t></p><div class="m-tags"><span class="m-tag">ERP</span><span class="m-tag">API</span></div><a class="m-card-link" href="#contacto" t-att-aria-label="&quot;Discuss Odoo and integrations&quot; if myn_en else &quot;Conversar sobre Odoo e integrações&quot;"><t t-if="myn_en">Discuss this service ↗</t><t t-else="">Conversar sobre este serviço ↗</t></a></article><article class="m-card"><span class="m-number">03 / THINK</span><div class="m-icon" aria-hidden="true">✦</div><h3><t t-if="myn_en">Process automation</t><t t-else="">Automação de processos</t></h3><p><t t-if="myn_en">We connect systems, automate repetitive tasks and simplify data management.</t><t t-else="">Integramos sistemas, automatizamos tarefas repetitivas e simplificamos a gestão de dados.</t></p><div class="m-tags"><span class="m-tag">Data</span><span class="m-tag">Workflows</span></div><a class="m-card-link" href="#contacto" t-att-aria-label="&quot;Discuss process automation&quot; if myn_en else &quot;Conversar sobre automação de processos&quot;"><t t-if="myn_en">Discuss this service ↗</t><t t-else="">Conversar sobre este serviço ↗</t></a></article></div><div class="m-service-line"><p><strong><t t-if="myn_en">Already have a system?</t><t t-else="">Já tens um sistema?</t></strong> <t t-if="myn_en">We also work on existing projects, with incremental improvements and integrations.</t><t t-else="">Também trabalhamos sobre projetos existentes, com melhorias incrementais e integrações.</t></p><a href="#processo"><t t-if="myn_en">Explore our method ↗</t><t t-else="">Conhecer o nosso método ↗</t></a></div></div></section>
+<section id="solucoes" class="m-section m-paper" data-name="Monynha · Soluções"><div class="m-container"><div class="m-section-head"><div><p class="m-kicker"><t t-if="myn_en">01 / What we do</t><t t-else="">01 / O que fazemos</t></p><h2><t t-if="myn_en">Less complexity.</t><t t-else="">Menos complexidade.</t><br/><t t-if="myn_en">More possibilities.</t><t t-else="">Mais possibilidades.</t></h2><p class="m-intro"><t t-if="myn_en">From a process that needs room to breathe to an entirely new digital product: we connect strategy, design and engineering.</t><t t-else="">De um processo que precisa de respirar a um produto digital inteiramente novo: ligamos estratégia, design e engenharia.</t></p></div></div><div class="m-grid"><article class="m-card"><span class="m-number">01 / BUILD</span><div class="m-icon" aria-hidden="true">&lt;/&gt;</div><h3><t t-if="myn_en">Custom software</t><t t-else="">Software à medida</t></h3><p><t t-if="myn_en">Web applications, digital platforms, APIs and internal tools designed around real people and operations.</t><t t-else="">Aplicações web, plataformas digitais, APIs e ferramentas internas pensadas para pessoas e operações reais.</t></p><div class="m-tags"><span class="m-tag">Full stack</span><span class="m-tag">UX</span></div><a class="m-card-link" href="#contacto" t-att-aria-label="&quot;Discuss custom software&quot; if myn_en else &quot;Conversar sobre Software à medida&quot;"><t t-if="myn_en">Discuss this service ↗</t><t t-else="">Conversar sobre este serviço ↗</t></a></article><article class="m-card"><span class="m-number">02 / CONNECT</span><div class="m-icon" aria-hidden="true">↔</div><h3><t t-if="myn_en">Odoo &amp; integrations</t><t t-else="">Odoo &amp; integrações</t></h3><p><t t-if="myn_en">ERP, CRM, process automation and systems integration to turn fragmented operations into clear workflows.</t><t t-else="">ERP, CRM, automação de processos e integração de sistemas para transformar operações dispersas em fluxos claros.</t></p><div class="m-tags"><span class="m-tag">ERP</span><span class="m-tag">API</span></div><a class="m-card-link" href="#contacto" t-att-aria-label="&quot;Discuss Odoo and integrations&quot; if myn_en else &quot;Conversar sobre Odoo e integrações&quot;"><t t-if="myn_en">Discuss this service ↗</t><t t-else="">Conversar sobre este serviço ↗</t></a></article><article class="m-card"><span class="m-number">03 / AUTOMATE</span><div class="m-icon" aria-hidden="true">✦</div><h3><t t-if="myn_en">Process automation</t><t t-else="">Automação de processos</t></h3><p><t t-if="myn_en">We connect systems, automate repetitive tasks and simplify data management.</t><t t-else="">Integramos sistemas, automatizamos tarefas repetitivas e simplificamos a gestão de dados.</t></p><div class="m-tags"><span class="m-tag">Data</span><span class="m-tag">Workflows</span></div><a class="m-card-link" href="#contacto" t-att-aria-label="&quot;Discuss process automation&quot; if myn_en else &quot;Conversar sobre automação de processos&quot;"><t t-if="myn_en">Discuss this service ↗</t><t t-else="">Conversar sobre este serviço ↗</t></a></article></div><div class="m-service-line"><p><strong><t t-if="myn_en">Already have a system?</t><t t-else="">Já tens um sistema?</t></strong> <t t-if="myn_en">We also work on existing projects, with incremental improvements and integrations.</t><t t-else="">Também trabalhamos sobre projetos existentes, com melhorias incrementais e integrações.</t></p><a href="#processo"><t t-if="myn_en">Explore our method ↗</t><t t-else="">Conhecer o nosso método ↗</t></a></div></div></section>
 <section id="labs" class="m-section m-labs" data-name="Monynha · Labs"><div class="m-container"><p class="m-kicker"><t t-if="myn_en">02 / Studio creations</t><t t-else="">02 / Criaturas do estúdio</t></p><h2><t t-if="myn_en">Ideas brought to life.</t><t t-else="">Ideias que ganham vida.</t></h2><p class="m-intro mb-5"><t t-if="myn_en">Open projects, experiments and products exploring new ways to make technology useful.</t><t t-else="">Projetos abertos, experiências e produtos que exploram novas formas de tornar a tecnologia útil.</t></p><div class="m-projects"><article class="m-project"><div class="m-project-art m-art-facodi" aria-hidden="true"><span class="m-project-word">FACODI.</span></div><div class="m-project-body"><span class="m-tag"><t t-if="myn_en">Education · Open source</t><t t-else="">Educação · Open source</t></span><div><h3>FACODI.</h3><p><t t-if="myn_en">A digital community college organising educational resources and accessible learning paths.</t><t t-else="">Uma faculdade comunitária digital que organiza recursos educativos e percursos de aprendizagem acessíveis.</t></p></div><a href="https://facodi.com" rel="noopener"><t t-if="myn_en">Explore the platform ↗</t><t t-else="">Conhecer a plataforma ↗</t></a></div></article><article class="m-project"><div class="m-project-art m-art-open2" aria-hidden="true"><span class="m-project-word">O2.</span></div><div class="m-project-body"><span class="m-tag"><t t-if="myn_en">Engineering · Open source</t><t t-else="">Engenharia · Open source</t></span><div><h3>Open2Tech (O2).</h3><p><t t-if="myn_en">Open2Tech (O2) is Monynha Softwares’ open development organisation on GitHub, formerly Monynha-Softwares.</t><t t-else="">Open2Tech (O2) é a organização de desenvolvimento aberto da Monynha Softwares no GitHub, anteriormente Monynha-Softwares.</t></p></div><a href="https://github.com/Open2Tech" rel="noopener"><t t-if="myn_en">Explore Monynha on GitHub ↗</t><t t-else="">Explorar a Monynha no GitHub ↗</t></a></div></article><article class="m-project"><div class="m-project-art m-art-boteco" aria-hidden="true"><span class="m-project-word">BOTECO.</span></div><div class="m-project-body"><span class="m-tag">Lab · Food tech</span><div><h3>Boteco PRO.</h3><p><t t-if="myn_en">A digital toolkit concept for bars and restaurants, from operations to customer experience.</t><t t-else="">Conceito de ferramentas digitais para bares e restaurantes, da organização operacional à experiência do cliente.</t></p></div><a href="https://github.com/marcelo-m7" rel="noopener"><t t-if="myn_en">Explore the work ↗</t><t t-else="">Explorar o trabalho ↗</t></a></div></article><article class="m-project"><div class="m-project-art m-art-lead" aria-hidden="true"><span class="m-project-word">BRIEF.</span></div><div class="m-project-body"><span class="m-tag"><t t-if="myn_en">Lab · Digital discovery</t><t t-else="">Lab · Diagnóstico digital</t></span><div><h3>Lead Generator.</h3><p><t t-if="myn_en">A prototype for structured commercial briefings and lead qualification.</t><t t-else="">Protótipo de briefing comercial estruturado e qualificação de contactos.</t></p></div><a href="https://github.com/marcelo-m7/Lead-Generator-Form" rel="noopener"><t t-if="myn_en">View the original project ↗</t><t t-else="">Ver o projeto original ↗</t></a></div></article></div></div></section>
 <section id="casos" class="m-section m-paper" data-name="Monynha · Casos de estudo"><div class="m-container"><p class="m-kicker"><t t-if="myn_en">Projects in depth</t><t t-else="">Projetos em detalhe</t></p><h2><t t-if="myn_en">Engineering in action.</t><t t-else="">Engenharia em ação.</t></h2><p class="m-intro"><t t-if="myn_en">Three initiatives with available code and documentation. Our work presented through problems, approaches and concrete deliverables.</t><t t-else="">Três iniciativas com código e documentação disponíveis. O nosso trabalho apresentado através de problemas, abordagens e resultados concretos.</t></p><div class="m-case-grid"><article class="m-case"><div class="m-case-top"><span class="m-case-index">01</span><span class="m-case-type"><t t-if="myn_en">Open education · Platform</t><t t-else="">Educação aberta · Plataforma</t></span></div><h3>FACODI.</h3><dl><dt><t t-if="myn_en">Challenge</t><t t-else="">Desafio</t></dt><dd><t t-if="myn_en">Organise scattered resources into accessible learning paths.</t><t t-else="">Organizar recursos dispersos em percursos de aprendizagem acessíveis.</t></dd><dt><t t-if="myn_en">Approach</t><t t-else="">Abordagem</t></dt><dd><t t-if="myn_en">Curriculum catalogue, learning sequences and a React frontend connected to Supabase.</t><t t-else="">Catálogo curricular, sequências de estudo e frontend React ligado ao Supabase.</t></dd><dt><t t-if="myn_en">What exists</t><t t-else="">O que existe</t></dt><dd><t t-if="myn_en">An open platform for exploring courses, curricular units and learning materials.</t><t t-else="">Uma plataforma aberta para explorar cursos, unidades curriculares e materiais educativos.</t></dd></dl><div class="m-tags"><span class="m-tag">React</span><span class="m-tag">TypeScript</span><span class="m-tag">Supabase</span><span class="m-tag">Cloudflare Workers</span></div><div class="m-case-links"><a href="https://facodi.com" rel="noopener"><t t-if="myn_en">Explore platform ↗</t><t t-else="">Explorar plataforma ↗</t></a><a href="https://github.com/Open2Tech/facodi" rel="noopener"><t t-if="myn_en">Source code ↗</t><t t-else="">Código-fonte ↗</t></a></div></article><article class="m-case"><div class="m-case-top"><span class="m-case-index">02</span><span class="m-case-type"><t t-if="myn_en">Business discovery · Original project</t><t t-else="">Diagnóstico comercial · Projeto original</t></span></div><h3>Monynha Lead Generator.</h3><dl><dt><t t-if="myn_en">Challenge</t><t t-else="">Desafio</t></dt><dd><t t-if="myn_en">Turn initial commercial contact into a structured brief.</t><t t-else="">Transformar o primeiro contacto comercial num briefing estruturado.</t></dd><dt><t t-if="myn_en">Approach</t><t t-else="">Abordagem</t></dt><dd><t t-if="myn_en">Six-step questionnaire, backend processing and email integration.</t><t t-else="">Questionário de seis etapas, processamento no backend e integração de email.</t></dd><dt><t t-if="myn_en">What exists</t><t t-else="">O que existe</t></dt><dd><t t-if="myn_en">An original lead qualification project with reports and recommendations.</t><t t-else="">Projeto original de qualificação de oportunidades com relatórios e recomendações.</t></dd></dl><div class="m-tags"><span class="m-tag">React</span><span class="m-tag">TypeScript</span><span class="m-tag">Supabase Edge Functions</span><span class="m-tag">APIs</span></div><div class="m-case-links"><a href="https://github.com/marcelo-m7/Lead-Generator-Form" rel="noopener"><t t-if="myn_en">Explore original project ↗</t><t t-else="">Explorar projeto original ↗</t></a></div></article><article class="m-case"><div class="m-case-top"><span class="m-case-index">03</span><span class="m-case-type"><t t-if="myn_en">Digital presence · Engineering</t><t t-else="">Presença digital · Engenharia</t></span></div><h3>Open2Tech (O2).</h3><dl><dt><t t-if="myn_en">Challenge</t><t t-else="">Desafio</t></dt><dd><t t-if="myn_en">Communicate complex technology services through a clear, inclusive experience.</t><t t-else="">Comunicar serviços tecnológicos complexos com uma experiência clara e inclusiva.</t></dd><dt><t t-if="myn_en">Approach</t><t t-else="">Abordagem</t></dt><dd><t t-if="myn_en">React frontend with navigation, multilingual content and Framer Motion animations.</t><t t-else="">Frontend React com navegação, conteúdo multilingue e animações Framer Motion.</t></dd><dt><t t-if="myn_en">What exists</t><t t-else="">O que existe</t></dt><dd><t t-if="myn_en">An institutional and service presentation foundation with code available to explore.</t><t t-else="">Base de apresentação institucional e serviços, com código disponível para consulta.</t></dd></dl><div class="m-tags"><span class="m-tag">React</span><span class="m-tag">Vite</span><span class="m-tag">TypeScript</span><span class="m-tag">Framer Motion</span></div><div class="m-case-links"><a href="https://github.com/marcelo-m7/open2.tech/tree/odoo" rel="noopener"><t t-if="myn_en">Explore implementation ↗</t><t t-else="">Explorar implementação ↗</t></a></div></article></div><p class="m-case-footnote"><t t-if="myn_en">These are development ecosystem projects, not client testimonials or guarantees of commercial results.</t><t t-else="">Estes são projetos do ecossistema de desenvolvimento, não testemunhos de clientes nem garantias de resultados comerciais.</t></p></div></section>
 <section id="processo" class="m-section m-paper" data-name="Monynha · Método"><div class="m-container"><p class="m-kicker"><t t-if="myn_en">03 / How we work</t><t t-else="">03 / Como trabalhamos</t></p><h2><t t-if="myn_en">From chaos to clarity.</t><t t-else="">Do caos à clareza.</t></h2><p class="m-intro mb-5"><t t-if="myn_en">A collaborative, transparent process focused on what matters.</t><t t-else="">Um percurso colaborativo, transparente e orientado ao que realmente importa.</t></p><div class="m-process"><article class="m-step"><span><t t-if="myn_en">01 — LISTEN</t><t t-else="">01 — ESCUTAR</t></span><h3><t t-if="myn_en">Discovery.</t><t t-else="">Diagnóstico.</t></h3><p><t t-if="myn_en">We understand the context, users, friction and opportunities before choosing tools.</t><t t-else="">Compreendemos o contexto, os utilizadores, as fricções e as oportunidades antes de escolher ferramentas.</t></p></article><article class="m-step"><span><t t-if="myn_en">02 — DESIGN</t><t t-else="">02 — DESENHAR</t></span><h3><t t-if="myn_en">Strategy.</t><t t-else="">Estratégia.</t></h3><p><t t-if="myn_en">We define priorities, architecture and a roadmap with measurable outcomes.</t><t t-else="">Definimos prioridades, arquitetura e uma proposta de evolução com resultados verificáveis.</t></p></article><article class="m-step"><span><t t-if="myn_en">03 — DELIVER</t><t t-else="">03 — ENTREGAR</t></span><h3><t t-if="myn_en">Build.</t><t t-else="">Construção.</t></h3><p><t t-if="myn_en">We build iteratively, validate with real people and improve as we learn.</t><t t-else="">Implementamos em ciclos, validamos com pessoas reais e melhoramos com o que aprendemos.</t></p></article></div></div></section>
