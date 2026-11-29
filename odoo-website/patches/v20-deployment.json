@@ -1,0 +1,43 @@
+{
+  "version": "V20",
+  "state": "prepared_not_deployed",
+  "instance": "https://edu-facodi.odoo.com",
+  "baseline_ref": "monynha/odoo-website-3",
+  "candidate_ref": "monynha/v20-responsive-briefing",
+  "patch": "odoo-website/patches/v20-responsive-briefing.xml",
+  "targets": [
+    {
+      "id": 4146,
+      "website_id": 2,
+      "key": "website.monynha-public",
+      "extension_key": "website.monynha-public-v20",
+      "path": "odoo-website/monynha-public.xml",
+      "base_blob_sha": "5086551a7a4b898b5eeb2f205bb1b2e06152e74e",
+      "candidate_blob_sha": "4ad6125f77047bc0200d03e0eb50d35475d66362",
+      "base_characters": 100228,
+      "candidate_characters": 102065
+    },
+    {
+      "id": 4145,
+      "website_id": 3,
+      "key": "website.monynha-softwares",
+      "extension_key": "website.monynha-preview-v20",
+      "path": "odoo-website/monynha-homepage.xml",
+      "base_blob_sha": "75a93e71ee54d74501d4df619d62a7468d6e4e96",
+      "candidate_blob_sha": "f1639ebd713a472a37c52137c102fc51c38a75ad",
+      "base_characters": 100267,
+      "candidate_characters": 102104
+    }
+  ],
+  "priority": 90,
+  "type": "qweb",
+  "mode": "extension",
+  "active": true,
+  "requires": [
+    "exact live baseline comparison",
+    "no existing conflicting active inherited view",
+    "website-scoped create capability",
+    "readback and anonymous PT/EN acceptance"
+  ],
+  "rollback": "Deactivate only the newly created extension view(s) after identity verification. Do not alter the base views. Do not merge full snapshots if the deployment uses inheritance."
+}
