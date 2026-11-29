@@ -1,0 +1,54 @@
+<data>
+  <xpath expr="//div[@id='monynha-home']/style" position="after">
+    <style type="text/css">
+/* myn-playful-v20 — visible briefing destinations and fluid hero rhythm */
+#monynha-home .m-brief-target{scroll-margin-top:32px}
+#monynha-home .m-brief-target:target{outline:3px solid #6940ab;outline-offset:-3px;background:#f5efff}
+#monynha-home .m-brief-choice:has(.m-brief-target:target){border-color:#6940ab;box-shadow:3px 3px 0 #9767e4}
+#monynha-home .m-hero{min-height:0}
+#monynha-home .m-hero-grid{width:100%;align-items:center}
+#monynha-home .m-hero-grid>*{min-width:0}
+#monynha-home .m-hero .m-reveal{min-width:0}
+#monynha-home .m-hero h1{font-size:clamp(38px,6.15vw,86px);line-height:1.035}
+#monynha-home .m-hero .m-heading-line{max-width:100%}
+#monynha-home .m-hero .m-actions{gap:14px;flex-wrap:wrap}
+#monynha-home .m-hero .m-button{min-height:48px;max-width:100%}
+#monynha-home .m-cute-stage{min-width:0}
+#monynha-home .m-section .m-section-head{gap:clamp(16px,3vw,36px)}
+#monynha-home .m-section h2{overflow-wrap:break-word}
+@media(max-width:860px){#monynha-home .m-hero{padding-block:clamp(32px,7vw,62px)}#monynha-home .m-hero-grid{gap:32px}#monynha-home .m-hero h1{font-size:clamp(38px,9vw,72px)}#monynha-home .m-section:not(.m-hero){padding-block:clamp(45px,8vw,70px)}}
+@media(max-width:540px){#monynha-home .m-hero h1{font-size:clamp(29px,8.8vw,47px)}#monynha-home .m-hero .m-actions{display:grid;grid-template-columns:minmax(0,1fr);width:100%}#monynha-home .m-hero .m-button{width:100%}#monynha-home .m-hero .m-kicker{white-space:normal;line-height:1.5}#monynha-home .m-cute-stage{box-shadow:4px 4px 0 #0b0b10}#monynha-home .m-cute-bottom{flex-wrap:wrap}#monynha-home .m-section:not(.m-hero){padding-block:44px}}
+@media(prefers-reduced-motion:reduce){#monynha-home .m-hero .m-actions,#monynha-home .m-hero .m-heading-ink{animation:none!important;transform:none!important;opacity:1!important}}
+</style>
+  </xpath>
+  <xpath expr="//details[@id='brief-software']/summary" position="attributes">
+    <attribute name="class">m-brief-target</attribute>
+    <attribute name="id">brief-target-software</attribute>
+  </xpath>
+  <xpath expr="//div[@id='brief-target-software']" position="attributes">
+    <attribute name="class">m-brief-choice-body</attribute>
+    <attribute name="id"/>
+    <attribute name="tabindex"/>
+  </xpath>
+  <xpath expr="//details[@id='brief-odoo']/summary" position="attributes">
+    <attribute name="class">m-brief-target</attribute>
+    <attribute name="id">brief-target-odoo</attribute>
+  </xpath>
+  <xpath expr="//div[@id='brief-target-odoo']" position="attributes">
+    <attribute name="class">m-brief-choice-body</attribute>
+    <attribute name="id"/>
+    <attribute name="tabindex"/>
+  </xpath>
+  <xpath expr="//details[@id='brief-automation']/summary" position="attributes">
+    <attribute name="class">m-brief-target</attribute>
+    <attribute name="id">brief-target-automation</attribute>
+  </xpath>
+  <xpath expr="//div[@id='brief-target-automation']" position="attributes">
+    <attribute name="class">m-brief-choice-body</attribute>
+    <attribute name="id"/>
+    <attribute name="tabindex"/>
+  </xpath>
+  <xpath expr="//p[@class='m-brief-privacy']" position="replace">
+    <p class="m-brief-privacy"><t t-if="myn_en">The button opens your email app with a template. You can edit everything before sending. The briefing is not submitted to or stored by a website form.</t><t t-else="">O botão abre a tua aplicação de email com um guião. Podes editar tudo antes de enviar. O briefing não é submetido nem guardado através de um formulário no website.</t></p>
+  </xpath>
+</data>
