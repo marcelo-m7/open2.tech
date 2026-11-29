@@ -535,7 +535,7 @@
 #monynha-home .m-brief-choice:has(.m-brief-target:target){border-color:#6940ab;box-shadow:3px 3px 0 #9767e4}
 #monynha-home .m-hero{min-height:0}
 #monynha-home .m-hero-grid{width:100%;align-items:center}
-#monynha-home .m-hero-grid>*{min-width:0}
+#monynha-home .m-hero-grid .m-reveal,#monynha-home .m-hero-grid .m-cute-stage{min-width:0}
 #monynha-home .m-hero .m-reveal{min-width:0}
 #monynha-home .m-hero h1{font-size:clamp(38px,6.15vw,86px);line-height:1.035}
 #monynha-home .m-hero .m-heading-line{max-width:100%}
