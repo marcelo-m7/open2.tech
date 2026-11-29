@@ -1,33 +1,55 @@
 # Monynha Softwares — Odoo website
 
-Canonical public URL: https://edu-facodi.odoo.com/monynha (website 2, page 23, view 4146, key `website.monynha-public`). English: `/en/monynha`. The FACODI homepage remains separate. Website 3, page 22, view 4145 (`website.monynha-softwares`) is an isolated preview.
+Canonical entry: https://edu-facodi.odoo.com/monynha (website 2, page 23, view 4146, key `website.monynha-public`).
+Explicit locales: `/pt_PT/monynha` (Portuguese) and `/en/monynha` (English).
+The FACODI homepage remains separate. Website 3, page 22, view 4145 (`website.monynha-softwares`) is an isolated preview.
 
-## V13 — Playful Studio
+## V16 — Playful Studio
 
 - `monynha-public.xml`: canonical public QWeb snapshot.
 - `monynha-homepage.xml`: isolated preview snapshot.
 - Official contact: monynha@facodi.com.
-- GitHub organisation: https://github.com/Open2Tech — O2 is the Monynha Softwares GitHub identity.
+- GitHub organisation: https://github.com/Open2Tech — O2 is Monynha's GitHub identity.
 
-Both templates have eight sections, PT/EN content, rounded neobrutalist components, original SVG branding, local typography, responsive navigation, portfolio, case studies, FAQ and a native expandable fairy message. The AI/automatic diagnostic wizard was removed in V8. Contact is direct via email; no automatic submission or CRM integration is enabled.
+Both templates contain eight sections, bilingual content, original SVG branding, native CSS motion, rounded neobrutalist components, locally hosted Space Grotesk, responsive navigation, portfolio filters, two expandable image galleries, three case studies, FAQ, a native fairy message and three expandable service-specific email briefs (six language-specific mailto variants). No automatic submission, diagnosis, AI or CRM integration is enabled.
 
-Motion is CSS-only and includes reduced-motion support. V13 removes 42 flat rules exclusively targeting retired markup (5,432 characters per template); the public QWeb source is 82,576 characters after adding the new interaction. This is a source-size comparison, not a network or Lighthouse measurement.
+V16 introduces shared tokens for radii, shadows, sticker colors and focus; fixes the navigation's grid layout and explicit locale URLs on the public page; gives the heading an accessible name; and sets `website_meta_og_img=/web/image/1747` on both views. No exactly identical standalone scoped CSS rules were found in the V16 deduplication check. Prior V13 removed 42 retired flat rules.
+
+## Design system
+
+| Token | Value |
+| --- | --- |
+| Ink | #0b0b10 |
+| Dark background | #171220 |
+| Violet | #9767e4 |
+| Lilac | #d6baff |
+| Paper | #fafafc |
+| Mint | #a8f5cb |
+| Sticker pink | #ffb3d9 |
+| Sticker yellow | #fff0a8 |
+| Radius | 10 / 14 / 22 / 28px |
+| Hard shadows | 3 / 4 / 5px |
+| Focus on light surfaces | #6940ab |
+
+Use native semantic controls and prefer CSS-only finite motion. Respect prefers-reduced-motion. Keep illustrations separate from meaningful text, use source artwork only with verified provenance, and avoid unnecessary libraries.
 
 ## Odoo assets
 
-These are existing public assets associated with website 2 and view 4146. IDs are instance-specific; check ownership and MIME type before restoring on another instance.
+Instance-specific attachment IDs (website 2, view 4146). Check ownership, visibility and MIME before restoring.
 
 | Attachment | Purpose | Source |
 | --- | --- | --- |
 | 1742 | Founder photograph | open2.tech/odoo/assets/marcelo.jpg |
-| 1743 | Historical Open2 homepage screenshot | open2.tech/odoo/docs/homepage.png |
-| 1744 | Space Grotesk variable font | google/fonts/ofl/spacegrotesk |
+| 1743 | Historical Open2 homepage | open2.tech/odoo/docs/homepage.png |
+| 1744 | Space Grotesk font | google/fonts/ofl/spacegrotesk |
 | 1745 | SIL OFL 1.1 license | google/fonts/ofl/spacegrotesk/OFL.txt |
+| 1746 | FACODI promotional image | Open2Tech/facodi/facodi/public/social-preview-default.png |
+| 1747 | Original Open2 social artwork | open2.tech/odoo/assets/base-colors.png |
 
 ## Validation and rollback
 
-API readback confirms both views and snapshots match. Structural checks cover anchor destinations, unique IDs, SVG references, eight sections, contact policy and absence of new scripts. Browser rendering, anonymous asset responses, keyboard interaction and language switching still require verification. Public page is published but indexing remains disabled pending browser validation. The preview and public snapshots differ in template key and locale destinations.
+2026-11-29: anonymous public content and head metadata verified on both explicit locale URLs after V16. Portuguese and English hero texts, official contact, spaced heading and OG/Twitter image references are correct. The unprefixed URL may redirect according to visitor language. The native language-cookie redirect returned English in an anonymous fetch, so public language switches now link to the explicit locale paths.
 
-Restore only after checking website, view identity and current content. V12 rollback references: public commit `8b596be170bd932399c8f2ab8ff7455c93891366`; preview commit `22c47202b458dde08e45b63af3a5df4a35b664bb`. Never overwrite global homepage views. Do not change website-level domains, authentication, or email routing.
+API readback and exact GitHub snapshots verified. Structural checks cover unique IDs, anchors, eight sections, contact and no new scripts. Actual visual layout at desktop/mobile viewport sizes, asset decoding, keyboard interactions and motion still need browser acceptance testing. Noindex remains enabled deliberately. Site name and favicon remain inherited from FACODI; never change website-level branding just to modify this page.
 
-Next: visual acceptance and real portfolio imagery with provenance; avoid adding speculative functionality or unnecessary frontend weight.
+V15 rollback references: public commit `87f81c37d763c2430806a538aad2762373c04995`; preview commit `e15ae9614b0570af18d49ba37d02cae1b0ebc634`. Previous OG image field was unset on the public view. Restore only after verifying target website, view, existing metadata and current source. Do not change website-level domains, authentication or email routing.
