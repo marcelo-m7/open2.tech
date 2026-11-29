@@ -1,0 +1,48 @@
+{
+  "version": "V20",
+  "state": "deployed_via_literal_patch_do_not_apply_inherited_patch",
+  "instance": "https://edu-facodi.odoo.com",
+  "baseline_ref": "monynha/odoo-website-3",
+  "candidate_ref": "monynha/v20-responsive-briefing",
+  "patch": "odoo-website/patches/v20-responsive-briefing.xml",
+  "targets": [
+    {
+      "id": 4146,
+      "website_id": 2,
+      "key": "website.monynha-public",
+      "extension_key": "website.monynha-public-v20",
+      "path": "odoo-website/monynha-public.xml",
+      "base_blob_sha": "5086551a7a4b898b5eeb2f205bb1b2e06152e74e",
+      "candidate_blob_sha": "6004dbb4692d6fcaed76eab84354056e58236e52",
+      "base_characters": 100228,
+      "candidate_characters": 102114,
+      "verified_qweb_sha256": "682628895b56a827907e94f20adb632eea8092930de0c91e079e662547f3ca8e"
+    },
+    {
+      "id": 4145,
+      "website_id": 3,
+      "key": "website.monynha-softwares",
+      "extension_key": "website.monynha-preview-v20",
+      "path": "odoo-website/monynha-homepage.xml",
+      "base_blob_sha": "75a93e71ee54d74501d4df619d62a7468d6e4e96",
+      "candidate_blob_sha": "db507c84378b06c8d05051112c04bd2a2d26e6c2",
+      "base_characters": 100267,
+      "candidate_characters": 102153,
+      "verified_qweb_sha256": "358c3360a976e591bab246160391b53ff47645594da241d654078d4610b125f6"
+    }
+  ],
+  "priority": 90,
+  "type": "qweb",
+  "mode": "extension",
+  "active": true,
+  "requires": [
+    "exact live baseline comparison",
+    "no existing conflicting active inherited view",
+    "website-scoped create capability",
+    "readback and anonymous PT/EN acceptance"
+  ],
+  "rollback": "Restore V19 source through the hash-guarded page update only after verifying current source and authorization; inherited patch was not applied.",
+  "applied_method": "odoo_atualizar_qweb_pagina: literal replacements, simulation and verified sha256",
+  "applied_at": "2026-11-29",
+  "patch_status": "Historical alternative only; do not apply."
+}
