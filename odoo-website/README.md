@@ -1,7 +1,10 @@
-# Monynha Softwares — Odoo Website
+# Monynha Softwares — Odoo website
 
-Snapshot of the deployed QWeb view, 2026-11-29. Website 3, page 22, view 4145 on edu-facodi.odoo.com. Template key `website.monynha-softwares`.
+Canonical public URL: https://edu-facodi.odoo.com/monynha (website 2, page 23, view 4146, key `website.monynha-public`). English: `/en/monynha`. The FACODI homepage is untouched. No standalone domain or DNS changes are required. The separate website 3, page 22, view 4145 (`website.monynha-softwares`) remains an isolated preview.
 
-The template is scoped to `#monynha-home`. It includes original Monynha SVG artwork from Lead-Generator-Form, CSS animation with reduced-motion support, anchor navigation, FAQ and direct email CTAs. This is an operational source backup, not an installable Odoo module. Do not apply it to another website or the global `website.homepage` template. Restore only after checking website, view identity and current content.
+- `monynha-public.xml`: canonical public QWeb snapshot.
+- `monynha-homepage.xml`: separate preview snapshot.
+- Official contact: monynha@facodi.com. All public contact/briefing links use this address.
+- GitHub organisation: https://github.com/Open2Tech — O2 is the Monynha Softwares GitHub identity, formerly Monynha-Softwares.
 
-The new site has no independent domain and is not indexed. Browser rendering and native favicon still need validation. Contact links use the original address; there is no CRM or AI diagnosis integration.
+Both templates include scoped styles, bilingual content, original SVG, portfolio, FAQ, and local rule-based diagnosis. No automatic transmission, CRM or AI backend is enabled. The public page is published but indexing remains disabled until browser validation. API readback is not a rendered browser test. Before restoration, verify target view, website, route and current source; never overwrite global homepage views. The two snapshots differ in template key and language switch destinations.
