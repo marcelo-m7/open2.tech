@@ -1,0 +1,206 @@
+<t name="Monynha Softwares — Homepage" t-name="website.monynha-softwares"><t t-call="website.layout" pageName.f="homepage"><div id="wrap" class="oe_structure monynha-homepage"><div id="monynha-home">
+<style type="text/css">
+#monynha-home{--m-ink:#0b0b10;--m-bg:#171220;--m-violet:#9767e4;--m-lilac:#d6baff;--m-paper:#fafafc;--m-line:#3b304b;--m-mint:#a8f5cb;--m-pink:#ff86c4;--m-cyan:#85e9fa;background:var(--m-bg);color:var(--m-paper);font-family:Inter,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;overflow:hidden;isolation:isolate}
+#monynha-home *{box-sizing:border-box}
+#monynha-home a{color:inherit;text-decoration:none}
+#monynha-home a:focus-visible{outline:3px solid var(--m-lilac);outline-offset:5px}
+#monynha-home h1,#monynha-home h2,#monynha-home h3,#monynha-home p{margin:0}
+#monynha-home h1,#monynha-home h2,#monynha-home h3{font-family:"Space Grotesk",Inter,system-ui,sans-serif;letter-spacing:-.055em;color:inherit;font-weight:800;line-height:1.03}
+#monynha-home .m-container{max-width:1220px;margin:auto;padding-inline:clamp(20px,5vw,64px)}
+#monynha-home .m-nav{position:relative;z-index:4;display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap;padding-block:22px;border-bottom:1px solid var(--m-line)}
+#monynha-home .m-brand{display:flex;align-items:center;gap:12px;font-size:17px;font-weight:850;letter-spacing:-.06em;line-height:1}
+#monynha-home .m-mark{display:grid;place-items:center;width:45px;height:45px;background:var(--m-violet);color:var(--m-ink);border:2px solid var(--m-ink);border-radius:13px;font-size:25px;font-weight:900;box-shadow:3px 3px 0 #d6baff}
+#monynha-home .m-brand small{display:block;margin-top:5px;font-size:9px;letter-spacing:.22em;text-transform:uppercase;color:#d6baff}
+#monynha-home .m-links{display:flex;gap:clamp(12px,2vw,25px);align-items:center;flex-wrap:wrap;font-size:12px;font-weight:750;text-transform:uppercase;letter-spacing:.08em}
+#monynha-home .m-links a:hover{color:var(--m-lilac)}
+#monynha-home .m-button{display:inline-flex;align-items:center;justify-content:center;gap:12px;padding:15px 22px;border:2px solid var(--m-ink);border-radius:12px;background:var(--m-violet);color:var(--m-ink);font-weight:850;box-shadow:5px 5px 0 var(--m-ink);transition:transform .2s,box-shadow .2s;text-align:center;line-height:1.3}
+#monynha-home .m-button:hover{transform:translate(3px,3px);box-shadow:2px 2px 0 var(--m-ink)}
+#monynha-home .m-button-light{background:var(--m-paper)}
+#monynha-home .m-button-dark{background:var(--m-ink);color:white;box-shadow:5px 5px 0 var(--m-violet)}
+#monynha-home .m-kicker{font-size:11px;font-weight:800;letter-spacing:.19em;text-transform:uppercase;color:var(--m-lilac);display:flex;align-items:center;gap:10px;margin-bottom:24px}
+#monynha-home .m-kicker:before{content:"";height:9px;width:9px;border-radius:50%;background:var(--m-mint);box-shadow:0 0 18px var(--m-mint);flex:none}
+#monynha-home .m-hero{position:relative;min-height:clamp(560px,78vh,850px);display:flex;align-items:center;padding-block:clamp(55px,9vw,110px);background:radial-gradient(ellipse at 80% 38%,#452768 0,transparent 44%),radial-gradient(ellipse at 10% 80%,#232849 0,transparent 45%),var(--m-bg)}
+#monynha-home .m-hero-grid{display:grid;grid-template-columns:1.2fr .8fr;align-items:center;gap:clamp(35px,5vw,70px);width:100%}
+#monynha-home .m-hero h1{font-size:clamp(45px,7.3vw,104px);line-height:.92;letter-spacing:-.075em}
+#monynha-home .m-hero h1 span{display:block;color:var(--m-lilac);font-style:italic}
+#monynha-home .m-lead{font-size:clamp(17px,2vw,23px);color:#e1d9e9;max-width:620px;line-height:1.55;margin-top:27px}
+#monynha-home .m-actions{display:flex;flex-wrap:wrap;gap:16px;margin-top:32px}
+#monynha-home .m-hero-caption{font-size:12px;color:#c6bbd4;margin-top:24px;letter-spacing:.06em}
+#monynha-home .m-reveal{animation:myn-reveal .8s cubic-bezier(.22,1,.36,1) both}
+#monynha-home .m-board{position:relative;border:1px solid #7653a4;background:#100d18;border-radius:24px;padding:24px;box-shadow:12px 12px 0 #0b0b10;transform:rotate(2deg)}
+#monynha-home .m-board-top{display:flex;align-items:center;justify-content:space-between;gap:10px;font-size:10px;text-transform:uppercase;letter-spacing:.15em;color:#b8a7cc;border-bottom:1px solid var(--m-line);padding-bottom:15px}
+#monynha-home .m-dots{display:flex;gap:5px}
+#monynha-home .m-dots b{display:block;width:9px;height:9px;background:var(--m-pink);border-radius:50%}
+#monynha-home .m-dots b:nth-child(2){background:var(--m-violet)}
+#monynha-home .m-dots b:nth-child(3){background:var(--m-mint)}
+#monynha-home .m-orbit{height:210px;display:grid;place-items:center;position:relative;overflow:hidden;margin:12px 0;background:radial-gradient(circle,#392059 0,transparent 65%)}
+#monynha-home .m-orbit-ring{position:absolute;inset:20px 14%;border:1px dashed #9275b9;border-radius:50%;transform:rotate(-20deg)}
+#monynha-home .m-orbit-ring:nth-child(2){inset:32px 18%;transform:rotate(30deg)}
+#monynha-home .m-core{z-index:1;display:grid;place-items:center;width:88px;height:88px;border:2px solid #c8a7ff;border-radius:25px;background:linear-gradient(145deg,#e2cdff,#9767e4);color:var(--m-ink);font-size:49px;font-weight:900;box-shadow:0 0 45px #9767e478;animation:myn-float 5s ease-in-out infinite}
+#monynha-home .m-spark{position:absolute;width:10px;height:10px;background:#fff;border-radius:50%;top:40px;left:22%;box-shadow:0 0 12px 6px #9767e4,0 0 35px 12px #85e9fa66;animation:myn-fairy 7s ease-in-out infinite;pointer-events:none}
+#monynha-home .m-spark:before,#monynha-home .m-spark:after{content:"";position:absolute;top:-7px;width:15px;height:20px;border:1px solid #e5d3ff;background:#e5d3ff30;border-radius:70% 50%;transform:rotate(-30deg)}
+#monynha-home .m-spark:before{right:10px}
+#monynha-home .m-spark:after{left:10px;transform:rotate(30deg)}
+#monynha-home .m-terminal{padding:14px;background:#21182f;border-radius:12px;font:12px/1.8 ui-monospace,monospace;color:#d9c9f3;overflow-wrap:anywhere}
+#monynha-home .m-terminal b{color:var(--m-mint)}
+#monynha-home .m-tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+#monynha-home .m-tag{font-size:10px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;border:1px solid currentColor;border-radius:99px;padding:7px 10px}
+#monynha-home .m-strip{border-block:2px solid var(--m-ink);background:var(--m-violet);color:var(--m-ink);padding-block:17px}
+#monynha-home .m-strip .m-container{display:flex;justify-content:space-between;align-items:center;gap:12px 24px;flex-wrap:wrap;font-size:13px;font-weight:850;letter-spacing:.05em;text-transform:uppercase}
+#monynha-home .m-section{padding-block:clamp(65px,9vw,115px)}
+#monynha-home .m-section h2{font-size:clamp(36px,5vw,68px);max-width:850px;margin-bottom:18px}
+#monynha-home .m-section-head{display:flex;align-items:end;justify-content:space-between;gap:32px;flex-wrap:wrap;margin-bottom:38px}
+#monynha-home .m-intro{font-size:17px;max-width:620px;line-height:1.6;opacity:.86}
+#monynha-home .m-paper{background:var(--m-paper);color:var(--m-ink)}
+#monynha-home .m-paper .m-kicker{color:#6940ab}
+#monynha-home .m-paper .m-kicker:before{background:#6940ab;box-shadow:none}
+#monynha-home .m-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+#monynha-home .m-card{border:2px solid var(--m-ink);border-radius:18px;padding:28px;background:white;box-shadow:5px 5px 0 var(--m-ink);display:flex;flex-direction:column;gap:17px;transition:transform .22s,box-shadow .22s}
+#monynha-home .m-card:hover{transform:translateY(-5px);box-shadow:5px 10px 0 var(--m-ink)}
+#monynha-home .m-card h3{font-size:29px}
+#monynha-home .m-card p{line-height:1.6;font-size:15px;color:#3c3549}
+#monynha-home .m-card .m-number{font-size:12px;font-family:ui-monospace,monospace;font-weight:800}
+#monynha-home .m-icon{display:grid;place-items:center;width:60px;height:60px;border:2px solid var(--m-ink);border-radius:15px;background:#d6baff;font:800 26px ui-monospace,monospace;box-shadow:3px 3px 0 var(--m-ink)}
+#monynha-home .m-card:nth-child(2) .m-icon{background:var(--m-mint)}
+#monynha-home .m-card:nth-child(3) .m-icon{background:var(--m-cyan)}
+#monynha-home .m-card .m-tags{margin-top:auto}
+#monynha-home .m-labs{background:#100d18}
+#monynha-home .m-projects{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+#monynha-home .m-project{position:relative;min-height:250px;display:flex;flex-direction:column;justify-content:space-between;border:1px solid #544162;border-radius:18px;padding:28px;background:linear-gradient(145deg,#251b35,#171220);transition:border-color .2s,transform .2s}
+#monynha-home .m-project:hover{border-color:var(--m-lilac);transform:translateY(-4px)}
+#monynha-home .m-project h3{font-size:36px;margin:18px 0 12px}
+#monynha-home .m-project p{font-size:15px;line-height:1.6;color:#d7cde4;max-width:460px}
+#monynha-home .m-project .m-tag{align-self:start;color:var(--m-mint)}
+#monynha-home .m-project a{font-weight:800;color:var(--m-lilac);margin-top:22px}
+#monynha-home .m-process{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}
+#monynha-home .m-step{border-top:3px solid var(--m-ink);padding-top:22px}
+#monynha-home .m-step span{font:800 13px ui-monospace,monospace;color:#6940ab}
+#monynha-home .m-step h3{font-size:27px;margin:16px 0 10px}
+#monynha-home .m-step p{font-size:15px;line-height:1.6}
+#monynha-home .m-contact{background:#d6baff;color:var(--m-ink)}
+#monynha-home .m-contact .m-kicker{color:#472071}
+#monynha-home .m-contact .m-kicker:before{background:#472071;box-shadow:none}
+#monynha-home .m-contact-grid{display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:35px}
+#monynha-home .m-brief{background:#fafafc;border:2px solid #0b0b10;border-radius:18px;padding:26px;box-shadow:7px 7px 0 #0b0b10}
+#monynha-home .m-brief h3{font-size:27px;margin-bottom:15px}
+#monynha-home .m-brief ol{margin:0 0 20px;padding-left:22px;line-height:1.8;font-size:15px}
+#monynha-home .m-brief p{font-size:12px;line-height:1.55;margin-top:14px;color:#554763}
+#monynha-home .m-footer{background:#0b0b10;color:#e9deff;padding-block:34px}
+#monynha-home .m-footer-row{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;align-items:center}
+#monynha-home .m-footer p{font-size:12px;line-height:1.65;color:#bcb2cb}
+#monynha-home .m-footer a:hover{color:var(--m-lilac)}
+@keyframes myn-reveal{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:translateY(0)}}
+@keyframes myn-float{0%,100%{transform:translateY(0) rotate(-7deg)}50%{transform:translateY(-12px) rotate(4deg)}}
+@keyframes myn-fairy{0%,100%{transform:translate(0,0)}25%{transform:translate(115px,-16px)}50%{transform:translate(150px,95px)}75%{transform:translate(20px,125px)}}
+@media(max-width:860px){#monynha-home .m-hero-grid,#monynha-home .m-contact-grid{grid-template-columns:1fr}#monynha-home .m-grid{grid-template-columns:1fr}#monynha-home .m-board{max-width:500px;width:100%;transform:none}#monynha-home .m-nav{gap:17px}#monynha-home .m-process{grid-template-columns:1fr}}
+@media(max-width:540px){#monynha-home .m-projects{grid-template-columns:1fr}#monynha-home .m-links{font-size:10px;gap:12px}#monynha-home .m-nav .m-button{padding:10px 13px;font-size:11px}#monynha-home .m-hero h1{font-size:clamp(35px,10vw,56px)}#monynha-home .m-actions .m-button{width:100%}#monynha-home .m-board{padding:15px}#monynha-home .m-hero{min-height:auto}#monynha-home .m-section h2{font-size:38px}}
+@media(prefers-reduced-motion:reduce){#monynha-home *,#monynha-home *:before,#monynha-home *:after{animation:none!important;transition:none!important}}
+
+#monynha-home .m-core-original{width:144px;height:144px;border:0;border-radius:26px;background:none;box-shadow:0 0 35px #9767e466;overflow:hidden}
+#monynha-home .m-core-original svg{display:block;width:100%;height:100%;object-fit:contain}
+#monynha-home .m-skip{position:absolute;top:8px;left:8px;z-index:20;transform:translateY(-180%);padding:12px 16px;background:#fafafc;color:#0b0b10;border-radius:8px}
+#monynha-home .m-skip:focus{transform:translateY(0)}
+#monynha-home .m-faq{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+#monynha-home .m-faq details{border:2px solid #0b0b10;border-radius:12px;padding:18px;background:#fff;box-shadow:3px 3px 0 #0b0b10}
+#monynha-home .m-faq summary{font-weight:800;cursor:pointer;font-size:16px}
+#monynha-home .m-faq details p{margin-top:12px;color:#3c3549;font-size:15px;line-height:1.6}
+#monynha-home .m-faq summary:focus-visible{outline:3px solid #6940ab;outline-offset:4px}
+#monynha-home section[id]{scroll-margin-top:20px}
+@media(max-width:640px){#monynha-home .m-faq{grid-template-columns:1fr}}
+</style>
+<a class="m-skip" href="#inicio">Saltar para o conteúdo</a><nav class="m-container m-nav" aria-label="Navegação principal"><a class="m-brand" href="#inicio"><span class="m-mark" aria-hidden="true">M.</span><span>monynha.<small>softwares</small></span></a><div class="m-links"><a href="#solucoes">Soluções</a><a href="#labs">Labs</a><a href="#processo">Método</a><a href="#sobre">Sobre</a></div><a class="m-button" href="#contacto">Começar projeto ↗</a></nav>
+<section id="inicio" tabindex="-1" class="m-hero" data-name="Monynha · Hero"><div class="m-container m-hero-grid"><div class="m-reveal"><p class="m-kicker">Software studio · Portugal · Remote first</p><h1>MONYNHA<span>SOFTWARES.</span></h1><p class="m-lead">Onde a engenharia encontra a intuição. Construímos produtos digitais que não apenas funcionam — <strong>eles respiram.</strong></p><div class="m-actions"><a class="m-button" href="#contacto">Começar projeto ↗</a><a class="m-button m-button-light" href="#labs">Explorar os nossos labs</a></div><p class="m-hero-caption">Engenharia com personalidade. Tecnologia com propósito.</p></div><div class="m-board" aria-label="Ilustração decorativa do estúdio"><div class="m-board-top"><div class="m-dots" aria-hidden="true"><b/><b/><b/></div><span>monynha / creative engine</span></div><div class="m-orbit" aria-hidden="true"><div class="m-orbit-ring"/><div class="m-orbit-ring"/><div class="m-core m-core-original"><svg xmlns="http://www.w3.org/2000/svg" width="160" height="160" aria-hidden="true" focusable="false" viewBox="0 0 1200 1200" fill="none">
+  <defs>
+    <linearGradient id="myn-brand-bg" x1="0" y1="0" x2="1200" y2="1200" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#110A22"/>
+      <stop offset="0.55" stop-color="#0F091E"/>
+      <stop offset="1" stop-color="#140B27"/>
+    </linearGradient>
+
+    <linearGradient id="myn-brand-msGrad" x1="260" y1="180" x2="960" y2="960" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#F5F2FF"/>
+      <stop offset="0.23" stop-color="#E7DBFF"/>
+      <stop offset="0.52" stop-color="#B780FF"/>
+      <stop offset="0.78" stop-color="#8D5AF1"/>
+      <stop offset="1" stop-color="#5E2DBF"/>
+    </linearGradient>
+
+    <linearGradient id="myn-brand-shadowGrad" x1="210" y1="250" x2="975" y2="1000" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#2D114D" stop-opacity="0.88"/>
+      <stop offset="1" stop-color="#07030E" stop-opacity="0.96"/>
+    </linearGradient>
+
+    <linearGradient id="myn-brand-strokeGrad" x1="310" y1="220" x2="900" y2="920" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#C997FF"/>
+      <stop offset="1" stop-color="#7B45E4"/>
+    </linearGradient>
+
+    <filter id="myn-brand-softGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="22" result="blur"/>
+      <feColorMatrix in="blur" type="matrix" values="1 0 0 0 0.58                 0 1 0 0 0.35                 0 0 1 0 1.00                 0 0 0 0.45 0"/>
+      <feMerge>
+        <feMergeNode/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <filter id="myn-brand-deepShadow" x="-40%" y="-40%" width="200%" height="200%">
+      <feOffset dx="24" dy="28" result="off1"/>
+      <feGaussianBlur in="off1" stdDeviation="18" result="blur1"/>
+      <feColorMatrix in="blur1" type="matrix" values="1 0 0 0 0                 0 1 0 0 0                 0 0 1 0 0                 0 0 0 0.62 0"/>
+      <feMerge>
+        <feMergeNode/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <filter id="myn-brand-smallGlow" x="-300%" y="-300%" width="700%" height="700%">
+      <feGaussianBlur stdDeviation="10"/>
+    </filter>
+
+    <clipPath id="myn-brand-clipS">
+      <path d="M852 339C852 298 818 264 771 264H584V396H737C765 396 789 417 789 442C789 468 765 489 737 489H612C534 489 470 548 470 620C470 693 534 752 612 752H839V620H646C617 620 593 600 593 574C593 549 617 528 646 528H771C850 528 914 469 914 396C914 364 903 339 852 339Z"/>
+    </clipPath>
+  </defs>
+
+  <rect width="1200" height="1200" rx="260" fill="url(#myn-brand-bg)"/>
+
+  <circle cx="165" cy="220" r="6" fill="#D8FF24" filter="url(#myn-brand-smallGlow)"/>
+  <circle cx="995" cy="290" r="7" fill="#A764FF" filter="url(#myn-brand-smallGlow)"/>
+  <circle cx="1040" cy="980" r="8" fill="#D8FF24" filter="url(#myn-brand-smallGlow)"/>
+  <circle cx="210" cy="910" r="6" fill="#8D5AF1" filter="url(#myn-brand-smallGlow)"/>
+
+  <g filter="url(#myn-brand-softGlow)" opacity="0.18">
+    <path d="M300 824L470 320H596L716 605L837 320H965L1135 824H998L892 487L754 824H675L543 487L437 824H300Z" fill="#A764FF"/>
+  </g>
+
+  <g filter="url(#myn-brand-deepShadow)">
+    <path d="M230 840L410 300H533L648 566L764 300H887L1067 840H935L824 505L694 840H603L473 505L362 840H230Z" fill="url(#myn-brand-shadowGrad)"/>
+    <path d="M852 339C852 298 818 264 771 264H584V396H737C765 396 789 417 789 442C789 468 765 489 737 489H612C534 489 470 548 470 620C470 693 534 752 612 752H839V620H646C617 620 593 600 593 574C593 549 617 528 646 528H771C850 528 914 469 914 396C914 364 903 339 852 339Z" fill="url(#myn-brand-shadowGrad)"/>
+  </g>
+
+  <g filter="url(#myn-brand-softGlow)">
+    <path d="M200 810L380 270H503L618 536L734 270H857L1037 810H905L794 475L664 810H573L443 475L332 810H200Z" fill="url(#myn-brand-msGrad)"/>
+    <path d="M852 339C852 298 818 264 771 264H584V396H737C765 396 789 417 789 442C789 468 765 489 737 489H612C534 489 470 548 470 620C470 693 534 752 612 752H839V620H646C617 620 593 600 593 574C593 549 617 528 646 528H771C850 528 914 469 914 396C914 364 903 339 852 339Z" fill="url(#myn-brand-msGrad)"/>
+  </g>
+
+  <g clip-path="url(#myn-brand-clipS)" opacity="0.88">
+    <path d="M210 755L360 305H465L575 555L685 305H790L940 755H827L736 468L633 755H528L424 468L333 755H210Z" fill="#0C0717"/>
+  </g>
+
+  <path d="M200 810L380 270H503L618 536L734 270H857L1037 810H905L794 475L664 810H573L443 475L332 810H200Z" stroke="url(#myn-brand-strokeGrad)" stroke-width="18" stroke-linejoin="round"/>
+  <path d="M852 339C852 298 818 264 771 264H584V396H737C765 396 789 417 789 442C789 468 765 489 737 489H612C534 489 470 548 470 620C470 693 534 752 612 752H839V620H646C617 620 593 600 593 574C593 549 617 528 646 528H771C850 528 914 469 914 396C914 364 903 339 852 339Z" stroke="url(#myn-brand-strokeGrad)" stroke-width="18" stroke-linejoin="round"/>
+
+  <path d="M304 864H896" stroke="#8D5AF1" stroke-opacity="0.3" stroke-width="16" stroke-linecap="round"/>
+  <text x="600" y="965" text-anchor="middle" fill="#F1EBFF" font-size="92" font-weight="700" letter-spacing="10" font-family="Arial, Helvetica, sans-serif">MONYNHA</text>
+  <text x="600" y="1050" text-anchor="middle" fill="#9E67FF" font-size="68" font-weight="700" letter-spacing="14" font-family="Arial, Helvetica, sans-serif">SOFTWARES</text>
+</svg></div><div class="m-spark"/></div><div class="m-terminal"><b>monynha@studio:~$</b> build --with-purpose<br/>✓ human-first design<br/>✓ reliable engineering<br/>✓ open possibilities</div><div class="m-tags"><span class="m-tag">Software</span><span class="m-tag">Odoo</span><span class="m-tag">IA aplicada</span></div></div></div></section>
+<div class="m-strip"><div class="m-container"><span>01 / Construir</span><span>✦</span><span>02 / Automatizar</span><span>✦</span><span>03 / Transformar</span></div></div>
+<section id="solucoes" class="m-section m-paper" data-name="Monynha · Soluções"><div class="m-container"><div class="m-section-head"><div><p class="m-kicker">01 / O que fazemos</p><h2>Menos complexidade.<br/>Mais possibilidades.</h2><p class="m-intro">De um processo que precisa de respirar a um produto digital inteiramente novo: ligamos estratégia, design e engenharia.</p></div></div><div class="m-grid"><article class="m-card"><span class="m-number">01 / BUILD</span><div class="m-icon" aria-hidden="true">&lt;/&gt;</div><h3>Software à medida</h3><p>Aplicações web, plataformas digitais, APIs e ferramentas internas pensadas para pessoas e operações reais.</p><div class="m-tags"><span class="m-tag">Full stack</span><span class="m-tag">UX</span></div></article><article class="m-card"><span class="m-number">02 / CONNECT</span><div class="m-icon" aria-hidden="true">↔</div><h3>Odoo &amp; integrações</h3><p>ERP, CRM, automação de processos e integração de sistemas para transformar operações dispersas em fluxos claros.</p><div class="m-tags"><span class="m-tag">ERP</span><span class="m-tag">API</span></div></article><article class="m-card"><span class="m-number">03 / THINK</span><div class="m-icon" aria-hidden="true">✦</div><h3>IA &amp; automação</h3><p>Assistentes inteligentes, pipelines de dados e automações que reduzem trabalho repetitivo e apoiam decisões.</p><div class="m-tags"><span class="m-tag">AI</span><span class="m-tag">Workflows</span></div></article></div></div></section>
+<section id="labs" class="m-section m-labs" data-name="Monynha · Labs"><div class="m-container"><p class="m-kicker">02 / Criaturas do estúdio</p><h2>Ideias que ganham vida.</h2><p class="m-intro mb-5">Projetos abertos, experiências e produtos que exploram novas formas de tornar a tecnologia útil.</p><div class="m-projects"><article class="m-project"><span class="m-tag">Educação · Open source</span><div><h3>FACODI.</h3><p>Uma faculdade comunitária digital que organiza recursos educativos e percursos de aprendizagem acessíveis.</p></div><a href="https://facodi.com" rel="noopener">Conhecer a plataforma ↗</a></article><article class="m-project"><span class="m-tag">Engenharia · Open source</span><div><h3>Open2.</h3><p>Iniciativa de tecnologia inclusiva e desenvolvimento aberto, com foco em pessoas, equipas e organizações.</p></div><a href="https://github.com/Open2Tech" rel="noopener">Explorar os repositórios ↗</a></article><article class="m-project"><span class="m-tag">Lab · Food tech</span><div><h3>Boteco PRO.</h3><p>Conceito de ferramentas digitais para bares e restaurantes, da organização operacional à experiência do cliente.</p></div><a href="https://github.com/marcelo-m7" rel="noopener">Explorar o trabalho ↗</a></article><article class="m-project"><span class="m-tag">Lab · Diagnóstico digital</span><div><h3>Lead Generator.</h3><p>Experimentação em diagnóstico de negócio, qualificação de oportunidades e IA aplicada ao primeiro contacto.</p></div><a href="https://github.com/marcelo-m7/Lead-Generator-Form" rel="noopener">Ver o projeto original ↗</a></article></div></div></section>
+<section id="processo" class="m-section m-paper" data-name="Monynha · Método"><div class="m-container"><p class="m-kicker">03 / Como trabalhamos</p><h2>Do caos à clareza.</h2><p class="m-intro mb-5">Um percurso colaborativo, transparente e orientado ao que realmente importa.</p><div class="m-process"><article class="m-step"><span>01 — ESCUTAR</span><h3>Diagnóstico.</h3><p>Compreendemos o contexto, os utilizadores, as fricções e as oportunidades antes de escolher ferramentas.</p></article><article class="m-step"><span>02 — DESENHAR</span><h3>Estratégia.</h3><p>Definimos prioridades, arquitetura e uma proposta de evolução com resultados verificáveis.</p></article><article class="m-step"><span>03 — ENTREGAR</span><h3>Construção.</h3><p>Implementamos em ciclos, validamos com pessoas reais e melhoramos com o que aprendemos.</p></article></div></div></section>
+<section id="sobre" class="m-section m-labs" data-name="Monynha · Sobre"><div class="m-container"><p class="m-kicker">04 / Engenharia com personalidade</p><h2>Software humano.<br/>Ambição sem barreiras.</h2><p class="m-lead">A Monynha Softwares é um estúdio de desenvolvimento focado em aproximar engenharia complexa e intuição humana. Acreditamos em acessibilidade, código aberto, criatividade e soluções que respeitam quem as utiliza.</p><div class="m-tags"><span class="m-tag">Human-first</span><span class="m-tag">Open source</span><span class="m-tag">Inclusão</span><span class="m-tag">Portugal · remoto</span></div></div></section>
+<section id="perguntas" class="m-section m-paper" data-name="Monynha · Perguntas frequentes"><div class="m-container"><p class="m-kicker">Antes de começarmos</p><h2>O que precisas de saber.</h2><p class="m-intro mb-5">Clareza desde a primeira conversa.</p><div class="m-faq"><details><summary>É possível melhorar um sistema existente?</summary><p>Sim. Podemos analisar a arquitetura, os processos e as integrações atuais antes de propor uma evolução incremental.</p></details><details><summary>Trabalham com Odoo e outras ferramentas?</summary><p>Odoo, aplicações web, APIs e automações fazem parte da nossa abordagem. A escolha depende das necessidades do projeto.</p></details><details><summary>Como começa um projeto?</summary><p>Com uma conversa sobre contexto, objetivos, utilizadores e restrições. A proposta é definida a partir desse diagnóstico.</p></details><details><summary>É obrigatório contratar depois do primeiro contacto?</summary><p>Não. O briefing inicial serve para perceber se existe alinhamento e quais podem ser os próximos passos.</p></details></div></div></section>
+<section id="contacto" class="m-section m-contact" data-name="Monynha · Contacto"><div class="m-container m-contact-grid"><div><p class="m-kicker">05 / Vamos criar</p><h2>O teu próximo projeto começa com uma conversa.</h2><p class="m-intro">Sem pressão, sem ruído. Conta-nos o desafio que queres resolver e vamos perceber o caminho certo.</p><div class="m-actions"><a class="m-button m-button-dark" href="mailto:hello@monynha.com?subject=Vamos%20construir%20um%20projeto">hello@monynha.com ↗</a></div></div><div class="m-brief"><h3>Briefing inicial.</h3><ol><li>O que queres construir ou melhorar?</li><li>Quem vai usar a solução?</li><li>Qual é o maior desafio neste momento?</li></ol><a class="m-button" href="mailto:hello@monynha.com?subject=Briefing%20de%20projeto&amp;body=Nome%3A%0AProjeto%3A%0ADesafio%3A%0AObjetivo%3A%0A">Enviar o meu briefing ↗</a><p>Abre a tua aplicação de email. Não são recolhidos dados por um formulário nesta página.</p></div></div></section>
+<footer class="m-footer"><div class="m-container m-footer-row"><div><a class="m-brand" href="#inicio"><span class="m-mark" aria-hidden="true">M.</span><span>monynha.<small>softwares</small></span></a><p class="mt-3">Engenharia com personalidade. © 2026 Monynha Softwares.</p></div><div class="m-links"><a href="https://github.com/Monynha-Softwares">GitHub</a><a href="https://www.instagram.com/monynha_softwares/">Instagram</a><a href="mailto:hello@monynha.com">Email</a><a href="#inicio">Voltar ao início ↑</a></div></div></footer>
+</div></div></t></t>
